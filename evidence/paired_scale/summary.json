@@ -1,0 +1,74 @@
+[
+  {
+    "method": "official",
+    "condition": "448",
+    "image_auc": 0.945988888888889,
+    "image_auc_seed_sd": 0.010133406432484874,
+    "false_alarm": 0.13444444444444445,
+    "false_alarm_seed_sd": 0.03074687578227047,
+    "tiny_miss": 0.29548104109507617,
+    "tiny_miss_seed_sd": 0.04698505604591672,
+    "tiny_recall_fpr5": 0.6337932061616273,
+    "tiny_recall_fpr5_seed_sd": 0.07224843700208629
+  },
+  {
+    "method": "official",
+    "condition": "672",
+    "image_auc": 0.9497203703703702,
+    "image_auc_seed_sd": 0.003750392297724423,
+    "false_alarm": 0.15907407407407406,
+    "false_alarm_seed_sd": 0.006990587440065513,
+    "tiny_miss": 0.24237530377881256,
+    "tiny_miss_seed_sd": 0.029481838802532363,
+    "tiny_recall_fpr5": 0.6211251737567527,
+    "tiny_recall_fpr5_seed_sd": 0.017839630211777487
+  },
+  {
+    "method": "official",
+    "condition": "average",
+    "image_auc": 0.9550296296296296,
+    "image_auc_seed_sd": 0.00578246693620573,
+    "false_alarm": 0.13444444444444445,
+    "false_alarm_seed_sd": 0.030245905752924886,
+    "tiny_miss": 0.2616847616847617,
+    "tiny_miss_seed_sd": 0.03343664819614774,
+    "tiny_recall_fpr5": 0.6838670654460128,
+    "tiny_recall_fpr5_seed_sd": 0.05556383962620734
+  },
+  {
+    "method": "fusion",
+    "condition": "448",
+    "image_auc": 0.9509277777777777,
+    "image_auc_seed_sd": 0.007870563614185347,
+    "false_alarm": 0.1333333333333333,
+    "false_alarm_seed_sd": 0.008940820521906156,
+    "tiny_miss": 0.2893328551223288,
+    "tiny_miss_seed_sd": 0.0316115715114503,
+    "tiny_recall_fpr5": 0.666254479850971,
+    "tiny_recall_fpr5_seed_sd": 0.06550544444658052
+  },
+  {
+    "method": "fusion",
+    "condition": "672",
+    "image_auc": 0.9553574074074075,
+    "image_auc_seed_sd": 0.004175162942533767,
+    "false_alarm": 0.1653703703703704,
+    "false_alarm_seed_sd": 0.018470307614506205,
+    "tiny_miss": 0.22303832172253224,
+    "tiny_miss_seed_sd": 0.027491429342190777,
+    "tiny_recall_fpr5": 0.6532277891927015,
+    "tiny_recall_fpr5_seed_sd": 0.016881148043759914
+  },
+  {
+    "method": "fusion",
+    "condition": "average",
+    "image_auc": 0.9590777777777778,
+    "image_auc_seed_sd": 0.004786268295606823,
+    "false_alarm": 0.14555555555555555,
+    "false_alarm_seed_sd": 0.01493814406638751,
+    "tiny_miss": 0.24268718786262644,
+    "tiny_miss_seed_sd": 0.05192250958002368,
+    "tiny_recall_fpr5": 0.677889765609064,
+    "tiny_recall_fpr5_seed_sd": 0.046038335998520544
+  }
+]

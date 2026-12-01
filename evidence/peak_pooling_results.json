@@ -1,0 +1,1614 @@
+{
+  "macro": [
+    {
+      "shot": 1,
+      "method": "control",
+      "auroc": 0.9509277777777777,
+      "auroc_sd": 0.007870563614185347,
+      "false_alarm_rate": 0.1333333333333333,
+      "false_alarm_rate_sd": 0.008940820521906156,
+      "miss_rate": 0.165,
+      "miss_rate_sd": 0.023511226632776487,
+      "tiny_miss_rate": 0.2893328551223288,
+      "tiny_miss_rate_sd": 0.0316115715114503
+    },
+    {
+      "shot": 1,
+      "method": "maximum",
+      "auroc": 0.9254925925925926,
+      "auroc_sd": 0.015624301795099903,
+      "false_alarm_rate": 0.08981481481481483,
+      "false_alarm_rate_sd": 0.024345337813450635,
+      "miss_rate": 0.2772222222222222,
+      "miss_rate_sd": 0.06834010806525236,
+      "tiny_miss_rate": 0.3721396835431923,
+      "tiny_miss_rate_sd": 0.08801123671871362
+    },
+    {
+      "shot": 2,
+      "method": "control",
+      "auroc": 0.9577296296296297,
+      "auroc_sd": 0.005077502221228922,
+      "false_alarm_rate": 0.13814814814814816,
+      "false_alarm_rate_sd": 0.016333081378757126,
+      "miss_rate": 0.13722222222222222,
+      "miss_rate_sd": 0.03097191081059187,
+      "tiny_miss_rate": 0.26754673026602854,
+      "tiny_miss_rate_sd": 0.05046146932075186
+    },
+    {
+      "shot": 2,
+      "method": "maximum",
+      "auroc": 0.9385370370370371,
+      "auroc_sd": 0.009033361236347051,
+      "false_alarm_rate": 0.10444444444444444,
+      "false_alarm_rate_sd": 0.013642254619787405,
+      "miss_rate": 0.23,
+      "miss_rate_sd": 0.07496295381349673,
+      "tiny_miss_rate": 0.3201600723530548,
+      "tiny_miss_rate_sd": 0.09765598660407868
+    },
+    {
+      "shot": 4,
+      "method": "control",
+      "auroc": 0.9653518518518519,
+      "auroc_sd": 0.003962573103011143,
+      "false_alarm_rate": 0.1601851851851852,
+      "false_alarm_rate_sd": 0.02823147996307225,
+      "miss_rate": 0.11055555555555556,
+      "miss_rate_sd": 0.009622504486493778,
+      "tiny_miss_rate": 0.22025973341762817,
+      "tiny_miss_rate_sd": 0.019428602242732372
+    },
+    {
+      "shot": 4,
+      "method": "maximum",
+      "auroc": 0.9528592592592592,
+      "auroc_sd": 0.009680579600374002,
+      "false_alarm_rate": 0.11574074074074074,
+      "false_alarm_rate_sd": 0.02201523976460406,
+      "miss_rate": 0.15166666666666664,
+      "miss_rate_sd": 0.049074772881118195,
+      "tiny_miss_rate": 0.22545234168041187,
+      "tiny_miss_rate_sd": 0.07478511412151698
+    },
+    {
+      "shot": 8,
+      "method": "control",
+      "auroc": 0.9708888888888888,
+      "auroc_sd": 0.007119745192416597,
+      "false_alarm_rate": 0.1635185185185185,
+      "false_alarm_rate_sd": 0.05261475797912261,
+      "miss_rate": 0.08722222222222221,
+      "miss_rate_sd": 0.013368010461684414,
+      "tiny_miss_rate": 0.19056826732265328,
+      "tiny_miss_rate_sd": 0.024376710578846095
+    },
+    {
+      "shot": 8,
+      "method": "maximum",
+      "auroc": 0.956985185185185,
+      "auroc_sd": 0.01045077280699257,
+      "false_alarm_rate": 0.10462962962962964,
+      "false_alarm_rate_sd": 0.006627974136360467,
+      "miss_rate": 0.135,
+      "miss_rate_sd": 0.03609401304617952,
+      "tiny_miss_rate": 0.21674339656795802,
+      "tiny_miss_rate_sd": 0.04871839156728894
+    }
+  ],
+  "settings": [
+    {
+      "category": "candle",
+      "shot": 1,
+      "seed": 0,
+      "method": "control",
+      "auroc": 0.8886000000000001,
+      "false_alarm_rate": 0.08,
+      "miss_rate": 0.23,
+      "tiny_miss_rate": 0.21621621621621623
+    },
+    {
+      "category": "candle",
+      "shot": 1,
+      "seed": 0,
+      "method": "maximum",
+      "auroc": 0.8441000000000001,
+      "false_alarm_rate": 0.06,
+      "miss_rate": 0.44,
+      "tiny_miss_rate": 0.4594594594594595
+    },
+    {
+      "category": "capsules",
+      "shot": 1,
+      "seed": 0,
+      "method": "control",
+      "auroc": 0.9870000000000001,
+      "false_alarm_rate": 0.08333333333333333,
+      "miss_rate": 0.07,
+      "tiny_miss_rate": 0.1282051282051282
+    },
+    {
+      "category": "capsules",
+      "shot": 1,
+      "seed": 0,
+      "method": "maximum",
+      "auroc": 0.9661666666666666,
+      "false_alarm_rate": 0.05,
+      "miss_rate": 0.27,
+      "tiny_miss_rate": 0.3076923076923077
+    },
+    {
+      "category": "cashew",
+      "shot": 1,
+      "seed": 0,
+      "method": "control",
+      "auroc": 0.9426,
+      "false_alarm_rate": 0.02,
+      "miss_rate": 0.33,
+      "tiny_miss_rate": 0.5789473684210527
+    },
+    {
+      "category": "cashew",
+      "shot": 1,
+      "seed": 0,
+      "method": "maximum",
+      "auroc": 0.8682,
+      "false_alarm_rate": 0.04,
+      "miss_rate": 0.44,
+      "tiny_miss_rate": 0.6842105263157895
+    },
+    {
+      "category": "chewinggum",
+      "shot": 1,
+      "seed": 0,
+      "method": "control",
+      "auroc": 0.986,
+      "false_alarm_rate": 0.34,
+      "miss_rate": 0.01,
+      "tiny_miss_rate": 0.16666666666666666
+    },
+    {
+      "category": "chewinggum",
+      "shot": 1,
+      "seed": 0,
+      "method": "maximum",
+      "auroc": 0.9592,
+      "false_alarm_rate": 0.26,
+      "miss_rate": 0.02,
+      "tiny_miss_rate": 0.0
+    },
+    {
+      "category": "fryum",
+      "shot": 1,
+      "seed": 0,
+      "method": "control",
+      "auroc": 0.9512,
+      "false_alarm_rate": 0.06,
+      "miss_rate": 0.14,
+      "tiny_miss_rate": 0.3055555555555556
+    },
+    {
+      "category": "fryum",
+      "shot": 1,
+      "seed": 0,
+      "method": "maximum",
+      "auroc": 0.9486,
+      "false_alarm_rate": 0.04,
+      "miss_rate": 0.3,
+      "tiny_miss_rate": 0.4444444444444444
+    },
+    {
+      "category": "pipe_fryum",
+      "shot": 1,
+      "seed": 0,
+      "method": "control",
+      "auroc": 0.9422,
+      "false_alarm_rate": 0.2,
+      "miss_rate": 0.08,
+      "tiny_miss_rate": 0.1282051282051282
+    },
+    {
+      "category": "pipe_fryum",
+      "shot": 1,
+      "seed": 0,
+      "method": "maximum",
+      "auroc": 0.8946000000000001,
+      "false_alarm_rate": 0.02,
+      "miss_rate": 0.44,
+      "tiny_miss_rate": 0.41025641025641024
+    },
+    {
+      "category": "candle",
+      "shot": 1,
+      "seed": 1,
+      "method": "control",
+      "auroc": 0.8884000000000001,
+      "false_alarm_rate": 0.18,
+      "miss_rate": 0.17,
+      "tiny_miss_rate": 0.2702702702702703
+    },
+    {
+      "category": "candle",
+      "shot": 1,
+      "seed": 1,
+      "method": "maximum",
+      "auroc": 0.8474000000000002,
+      "false_alarm_rate": 0.01,
+      "miss_rate": 0.64,
+      "tiny_miss_rate": 0.7027027027027027
+    },
+    {
+      "category": "capsules",
+      "shot": 1,
+      "seed": 1,
+      "method": "control",
+      "auroc": 0.9748333333333332,
+      "false_alarm_rate": 0.0,
+      "miss_rate": 0.47,
+      "tiny_miss_rate": 0.7435897435897436
+    },
+    {
+      "category": "capsules",
+      "shot": 1,
+      "seed": 1,
+      "method": "maximum",
+      "auroc": 0.9446666666666667,
+      "false_alarm_rate": 0.016666666666666666,
+      "miss_rate": 0.64,
+      "tiny_miss_rate": 0.717948717948718
+    },
+    {
+      "category": "cashew",
+      "shot": 1,
+      "seed": 1,
+      "method": "control",
+      "auroc": 0.9402,
+      "false_alarm_rate": 0.02,
+      "miss_rate": 0.38,
+      "tiny_miss_rate": 0.631578947368421
+    },
+    {
+      "category": "cashew",
+      "shot": 1,
+      "seed": 1,
+      "method": "maximum",
+      "auroc": 0.9007999999999999,
+      "false_alarm_rate": 0.12,
+      "miss_rate": 0.27,
+      "tiny_miss_rate": 0.5263157894736842
+    },
+    {
+      "category": "chewinggum",
+      "shot": 1,
+      "seed": 1,
+      "method": "control",
+      "auroc": 0.9925999999999999,
+      "false_alarm_rate": 0.14,
+      "miss_rate": 0.01,
+      "tiny_miss_rate": 0.0
+    },
+    {
+      "category": "chewinggum",
+      "shot": 1,
+      "seed": 1,
+      "method": "maximum",
+      "auroc": 0.9376,
+      "false_alarm_rate": 0.32,
+      "miss_rate": 0.07,
+      "tiny_miss_rate": 0.3333333333333333
+    },
+    {
+      "category": "fryum",
+      "shot": 1,
+      "seed": 1,
+      "method": "control",
+      "auroc": 0.957,
+      "false_alarm_rate": 0.1,
+      "miss_rate": 0.08,
+      "tiny_miss_rate": 0.16666666666666666
+    },
+    {
+      "category": "fryum",
+      "shot": 1,
+      "seed": 1,
+      "method": "maximum",
+      "auroc": 0.9349999999999999,
+      "false_alarm_rate": 0.04,
+      "miss_rate": 0.22,
+      "tiny_miss_rate": 0.3888888888888889
+    },
+    {
+      "category": "pipe_fryum",
+      "shot": 1,
+      "seed": 1,
+      "method": "control",
+      "auroc": 0.9097999999999999,
+      "false_alarm_rate": 0.42,
+      "miss_rate": 0.03,
+      "tiny_miss_rate": 0.07692307692307693
+    },
+    {
+      "category": "pipe_fryum",
+      "shot": 1,
+      "seed": 1,
+      "method": "maximum",
+      "auroc": 0.9536,
+      "false_alarm_rate": 0.2,
+      "miss_rate": 0.05,
+      "tiny_miss_rate": 0.05128205128205128
+    },
+    {
+      "category": "candle",
+      "shot": 1,
+      "seed": 2,
+      "method": "control",
+      "auroc": 0.9322999999999999,
+      "false_alarm_rate": 0.15,
+      "miss_rate": 0.13,
+      "tiny_miss_rate": 0.13513513513513514
+    },
+    {
+      "category": "candle",
+      "shot": 1,
+      "seed": 2,
+      "method": "maximum",
+      "auroc": 0.9253000000000001,
+      "false_alarm_rate": 0.06,
+      "miss_rate": 0.27,
+      "tiny_miss_rate": 0.2702702702702703
+    },
+    {
+      "category": "capsules",
+      "shot": 1,
+      "seed": 2,
+      "method": "control",
+      "auroc": 0.9651666666666665,
+      "false_alarm_rate": 0.06666666666666667,
+      "miss_rate": 0.14,
+      "tiny_miss_rate": 0.3076923076923077
+    },
+    {
+      "category": "capsules",
+      "shot": 1,
+      "seed": 2,
+      "method": "maximum",
+      "auroc": 0.9558333333333333,
+      "false_alarm_rate": 0.1,
+      "miss_rate": 0.11,
+      "tiny_miss_rate": 0.20512820512820512
+    },
+    {
+      "category": "cashew",
+      "shot": 1,
+      "seed": 2,
+      "method": "control",
+      "auroc": 0.9424,
+      "false_alarm_rate": 0.02,
+      "miss_rate": 0.44,
+      "tiny_miss_rate": 0.6578947368421053
+    },
+    {
+      "category": "cashew",
+      "shot": 1,
+      "seed": 2,
+      "method": "maximum",
+      "auroc": 0.8834000000000001,
+      "false_alarm_rate": 0.1,
+      "miss_rate": 0.3,
+      "tiny_miss_rate": 0.5
+    },
+    {
+      "category": "chewinggum",
+      "shot": 1,
+      "seed": 2,
+      "method": "control",
+      "auroc": 0.9838,
+      "false_alarm_rate": 0.32,
+      "miss_rate": 0.02,
+      "tiny_miss_rate": 0.16666666666666666
+    },
+    {
+      "category": "chewinggum",
+      "shot": 1,
+      "seed": 2,
+      "method": "maximum",
+      "auroc": 0.9652000000000001,
+      "false_alarm_rate": 0.12,
+      "miss_rate": 0.04,
+      "tiny_miss_rate": 0.16666666666666666
+    },
+    {
+      "category": "fryum",
+      "shot": 1,
+      "seed": 2,
+      "method": "control",
+      "auroc": 0.9808,
+      "false_alarm_rate": 0.08,
+      "miss_rate": 0.09,
+      "tiny_miss_rate": 0.19444444444444445
+    },
+    {
+      "category": "fryum",
+      "shot": 1,
+      "seed": 2,
+      "method": "maximum",
+      "auroc": 0.9576000000000001,
+      "false_alarm_rate": 0.04,
+      "miss_rate": 0.16,
+      "tiny_miss_rate": 0.2222222222222222
+    },
+    {
+      "category": "pipe_fryum",
+      "shot": 1,
+      "seed": 2,
+      "method": "control",
+      "auroc": 0.9518,
+      "false_alarm_rate": 0.12,
+      "miss_rate": 0.15,
+      "tiny_miss_rate": 0.3333333333333333
+    },
+    {
+      "category": "pipe_fryum",
+      "shot": 1,
+      "seed": 2,
+      "method": "maximum",
+      "auroc": 0.9716,
+      "false_alarm_rate": 0.02,
+      "miss_rate": 0.31,
+      "tiny_miss_rate": 0.3076923076923077
+    },
+    {
+      "category": "candle",
+      "shot": 2,
+      "seed": 0,
+      "method": "control",
+      "auroc": 0.9076000000000001,
+      "false_alarm_rate": 0.1,
+      "miss_rate": 0.21,
+      "tiny_miss_rate": 0.2702702702702703
+    },
+    {
+      "category": "candle",
+      "shot": 2,
+      "seed": 0,
+      "method": "maximum",
+      "auroc": 0.8783,
+      "false_alarm_rate": 0.0,
+      "miss_rate": 0.64,
+      "tiny_miss_rate": 0.7567567567567568
+    },
+    {
+      "category": "capsules",
+      "shot": 2,
+      "seed": 0,
+      "method": "control",
+      "auroc": 0.9866666666666667,
+      "false_alarm_rate": 0.05,
+      "miss_rate": 0.08,
+      "tiny_miss_rate": 0.15384615384615385
+    },
+    {
+      "category": "capsules",
+      "shot": 2,
+      "seed": 0,
+      "method": "maximum",
+      "auroc": 0.9701666666666666,
+      "false_alarm_rate": 0.016666666666666666,
+      "miss_rate": 0.33,
+      "tiny_miss_rate": 0.38461538461538464
+    },
+    {
+      "category": "cashew",
+      "shot": 2,
+      "seed": 0,
+      "method": "control",
+      "auroc": 0.9452,
+      "false_alarm_rate": 0.02,
+      "miss_rate": 0.33,
+      "tiny_miss_rate": 0.5789473684210527
+    },
+    {
+      "category": "cashew",
+      "shot": 2,
+      "seed": 0,
+      "method": "maximum",
+      "auroc": 0.8949999999999999,
+      "false_alarm_rate": 0.18,
+      "miss_rate": 0.24,
+      "tiny_miss_rate": 0.42105263157894735
+    },
+    {
+      "category": "chewinggum",
+      "shot": 2,
+      "seed": 0,
+      "method": "control",
+      "auroc": 0.9873999999999999,
+      "false_alarm_rate": 0.26,
+      "miss_rate": 0.02,
+      "tiny_miss_rate": 0.16666666666666666
+    },
+    {
+      "category": "chewinggum",
+      "shot": 2,
+      "seed": 0,
+      "method": "maximum",
+      "auroc": 0.9785999999999999,
+      "false_alarm_rate": 0.1,
+      "miss_rate": 0.05,
+      "tiny_miss_rate": 0.3333333333333333
+    },
+    {
+      "category": "fryum",
+      "shot": 2,
+      "seed": 0,
+      "method": "control",
+      "auroc": 0.9638,
+      "false_alarm_rate": 0.06,
+      "miss_rate": 0.09,
+      "tiny_miss_rate": 0.19444444444444445
+    },
+    {
+      "category": "fryum",
+      "shot": 2,
+      "seed": 0,
+      "method": "maximum",
+      "auroc": 0.9548,
+      "false_alarm_rate": 0.04,
+      "miss_rate": 0.29,
+      "tiny_miss_rate": 0.5277777777777778
+    },
+    {
+      "category": "pipe_fryum",
+      "shot": 2,
+      "seed": 0,
+      "method": "control",
+      "auroc": 0.9222,
+      "false_alarm_rate": 0.42,
+      "miss_rate": 0.04,
+      "tiny_miss_rate": 0.10256410256410256
+    },
+    {
+      "category": "pipe_fryum",
+      "shot": 2,
+      "seed": 0,
+      "method": "maximum",
+      "auroc": 0.9541999999999999,
+      "false_alarm_rate": 0.38,
+      "miss_rate": 0.0,
+      "tiny_miss_rate": 0.0
+    },
+    {
+      "category": "candle",
+      "shot": 2,
+      "seed": 1,
+      "method": "control",
+      "auroc": 0.9291999999999999,
+      "false_alarm_rate": 0.26,
+      "miss_rate": 0.09,
+      "tiny_miss_rate": 0.10810810810810811
+    },
+    {
+      "category": "candle",
+      "shot": 2,
+      "seed": 1,
+      "method": "maximum",
+      "auroc": 0.9198000000000001,
+      "false_alarm_rate": 0.04,
+      "miss_rate": 0.32,
+      "tiny_miss_rate": 0.2972972972972973
+    },
+    {
+      "category": "capsules",
+      "shot": 2,
+      "seed": 1,
+      "method": "control",
+      "auroc": 0.973,
+      "false_alarm_rate": 0.016666666666666666,
+      "miss_rate": 0.2,
+      "tiny_miss_rate": 0.4358974358974359
+    },
+    {
+      "category": "capsules",
+      "shot": 2,
+      "seed": 1,
+      "method": "maximum",
+      "auroc": 0.9615,
+      "false_alarm_rate": 0.06666666666666667,
+      "miss_rate": 0.14,
+      "tiny_miss_rate": 0.23076923076923078
+    },
+    {
+      "category": "cashew",
+      "shot": 2,
+      "seed": 1,
+      "method": "control",
+      "auroc": 0.9423999999999999,
+      "false_alarm_rate": 0.02,
+      "miss_rate": 0.25,
+      "tiny_miss_rate": 0.5
+    },
+    {
+      "category": "cashew",
+      "shot": 2,
+      "seed": 1,
+      "method": "maximum",
+      "auroc": 0.8834,
+      "false_alarm_rate": 0.14,
+      "miss_rate": 0.29,
+      "tiny_miss_rate": 0.47368421052631576
+    },
+    {
+      "category": "chewinggum",
+      "shot": 2,
+      "seed": 1,
+      "method": "control",
+      "auroc": 0.9865999999999999,
+      "false_alarm_rate": 0.2,
+      "miss_rate": 0.03,
+      "tiny_miss_rate": 0.16666666666666666
+    },
+    {
+      "category": "chewinggum",
+      "shot": 2,
+      "seed": 1,
+      "method": "maximum",
+      "auroc": 0.9752,
+      "false_alarm_rate": 0.1,
+      "miss_rate": 0.04,
+      "tiny_miss_rate": 0.16666666666666666
+    },
+    {
+      "category": "fryum",
+      "shot": 2,
+      "seed": 1,
+      "method": "control",
+      "auroc": 0.9823999999999999,
+      "false_alarm_rate": 0.16,
+      "miss_rate": 0.05,
+      "tiny_miss_rate": 0.08333333333333333
+    },
+    {
+      "category": "fryum",
+      "shot": 2,
+      "seed": 1,
+      "method": "maximum",
+      "auroc": 0.9718,
+      "false_alarm_rate": 0.08,
+      "miss_rate": 0.06,
+      "tiny_miss_rate": 0.08333333333333333
+    },
+    {
+      "category": "pipe_fryum",
+      "shot": 2,
+      "seed": 1,
+      "method": "control",
+      "auroc": 0.9588,
+      "false_alarm_rate": 0.2,
+      "miss_rate": 0.05,
+      "tiny_miss_rate": 0.10256410256410256
+    },
+    {
+      "category": "pipe_fryum",
+      "shot": 2,
+      "seed": 1,
+      "method": "maximum",
+      "auroc": 0.9738,
+      "false_alarm_rate": 0.18,
+      "miss_rate": 0.02,
+      "tiny_miss_rate": 0.02564102564102564
+    },
+    {
+      "category": "candle",
+      "shot": 2,
+      "seed": 2,
+      "method": "control",
+      "auroc": 0.9171999999999999,
+      "false_alarm_rate": 0.1,
+      "miss_rate": 0.21,
+      "tiny_miss_rate": 0.24324324324324326
+    },
+    {
+      "category": "candle",
+      "shot": 2,
+      "seed": 2,
+      "method": "maximum",
+      "auroc": 0.8734999999999999,
+      "false_alarm_rate": 0.04,
+      "miss_rate": 0.42,
+      "tiny_miss_rate": 0.32432432432432434
+    },
+    {
+      "category": "capsules",
+      "shot": 2,
+      "seed": 2,
+      "method": "control",
+      "auroc": 0.9756666666666667,
+      "false_alarm_rate": 0.0,
+      "miss_rate": 0.35,
+      "tiny_miss_rate": 0.6666666666666666
+    },
+    {
+      "category": "capsules",
+      "shot": 2,
+      "seed": 2,
+      "method": "maximum",
+      "auroc": 0.957,
+      "false_alarm_rate": 0.016666666666666666,
+      "miss_rate": 0.4,
+      "tiny_miss_rate": 0.4358974358974359
+    },
+    {
+      "category": "cashew",
+      "shot": 2,
+      "seed": 2,
+      "method": "control",
+      "auroc": 0.9416,
+      "false_alarm_rate": 0.04,
+      "miss_rate": 0.31,
+      "tiny_miss_rate": 0.5789473684210527
+    },
+    {
+      "category": "cashew",
+      "shot": 2,
+      "seed": 2,
+      "method": "maximum",
+      "auroc": 0.8924,
+      "false_alarm_rate": 0.06,
+      "miss_rate": 0.36,
+      "tiny_miss_rate": 0.6842105263157895
+    },
+    {
+      "category": "chewinggum",
+      "shot": 2,
+      "seed": 2,
+      "method": "control",
+      "auroc": 0.9900000000000001,
+      "false_alarm_rate": 0.16,
+      "miss_rate": 0.02,
+      "tiny_miss_rate": 0.16666666666666666
+    },
+    {
+      "category": "chewinggum",
+      "shot": 2,
+      "seed": 2,
+      "method": "maximum",
+      "auroc": 0.9738,
+      "false_alarm_rate": 0.3,
+      "miss_rate": 0.02,
+      "tiny_miss_rate": 0.16666666666666666
+    },
+    {
+      "category": "fryum",
+      "shot": 2,
+      "seed": 2,
+      "method": "control",
+      "auroc": 0.9734,
+      "false_alarm_rate": 0.14,
+      "miss_rate": 0.09,
+      "tiny_miss_rate": 0.19444444444444445
+    },
+    {
+      "category": "fryum",
+      "shot": 2,
+      "seed": 2,
+      "method": "maximum",
+      "auroc": 0.9664,
+      "false_alarm_rate": 0.06,
+      "miss_rate": 0.19,
+      "tiny_miss_rate": 0.19444444444444445
+    },
+    {
+      "category": "pipe_fryum",
+      "shot": 2,
+      "seed": 2,
+      "method": "control",
+      "auroc": 0.9560000000000001,
+      "false_alarm_rate": 0.28,
+      "miss_rate": 0.05,
+      "tiny_miss_rate": 0.10256410256410256
+    },
+    {
+      "category": "pipe_fryum",
+      "shot": 2,
+      "seed": 2,
+      "method": "maximum",
+      "auroc": 0.914,
+      "false_alarm_rate": 0.08,
+      "miss_rate": 0.33,
+      "tiny_miss_rate": 0.2564102564102564
+    },
+    {
+      "category": "candle",
+      "shot": 4,
+      "seed": 0,
+      "method": "control",
+      "auroc": 0.9222,
+      "false_alarm_rate": 0.15,
+      "miss_rate": 0.12,
+      "tiny_miss_rate": 0.16216216216216217
+    },
+    {
+      "category": "candle",
+      "shot": 4,
+      "seed": 0,
+      "method": "maximum",
+      "auroc": 0.886,
+      "false_alarm_rate": 0.01,
+      "miss_rate": 0.48,
+      "tiny_miss_rate": 0.5945945945945946
+    },
+    {
+      "category": "capsules",
+      "shot": 4,
+      "seed": 0,
+      "method": "control",
+      "auroc": 0.9793333333333334,
+      "false_alarm_rate": 0.05,
+      "miss_rate": 0.13,
+      "tiny_miss_rate": 0.28205128205128205
+    },
+    {
+      "category": "capsules",
+      "shot": 4,
+      "seed": 0,
+      "method": "maximum",
+      "auroc": 0.9693333333333333,
+      "false_alarm_rate": 0.1,
+      "miss_rate": 0.1,
+      "tiny_miss_rate": 0.20512820512820512
+    },
+    {
+      "category": "cashew",
+      "shot": 4,
+      "seed": 0,
+      "method": "control",
+      "auroc": 0.9548,
+      "false_alarm_rate": 0.02,
+      "miss_rate": 0.37,
+      "tiny_miss_rate": 0.631578947368421
+    },
+    {
+      "category": "cashew",
+      "shot": 4,
+      "seed": 0,
+      "method": "maximum",
+      "auroc": 0.8969999999999999,
+      "false_alarm_rate": 0.1,
+      "miss_rate": 0.3,
+      "tiny_miss_rate": 0.5
+    },
+    {
+      "category": "chewinggum",
+      "shot": 4,
+      "seed": 0,
+      "method": "control",
+      "auroc": 0.9894000000000001,
+      "false_alarm_rate": 0.3,
+      "miss_rate": 0.01,
+      "tiny_miss_rate": 0.16666666666666666
+    },
+    {
+      "category": "chewinggum",
+      "shot": 4,
+      "seed": 0,
+      "method": "maximum",
+      "auroc": 0.9816,
+      "false_alarm_rate": 0.08,
+      "miss_rate": 0.05,
+      "tiny_miss_rate": 0.3333333333333333
+    },
+    {
+      "category": "fryum",
+      "shot": 4,
+      "seed": 0,
+      "method": "control",
+      "auroc": 0.9788,
+      "false_alarm_rate": 0.14,
+      "miss_rate": 0.05,
+      "tiny_miss_rate": 0.1111111111111111
+    },
+    {
+      "category": "fryum",
+      "shot": 4,
+      "seed": 0,
+      "method": "maximum",
+      "auroc": 0.9618,
+      "false_alarm_rate": 0.08,
+      "miss_rate": 0.14,
+      "tiny_miss_rate": 0.19444444444444445
+    },
+    {
+      "category": "pipe_fryum",
+      "shot": 4,
+      "seed": 0,
+      "method": "control",
+      "auroc": 0.9568,
+      "false_alarm_rate": 0.2,
+      "miss_rate": 0.05,
+      "tiny_miss_rate": 0.10256410256410256
+    },
+    {
+      "category": "pipe_fryum",
+      "shot": 4,
+      "seed": 0,
+      "method": "maximum",
+      "auroc": 0.971,
+      "false_alarm_rate": 0.24,
+      "miss_rate": 0.01,
+      "tiny_miss_rate": 0.0
+    },
+    {
+      "category": "candle",
+      "shot": 4,
+      "seed": 1,
+      "method": "control",
+      "auroc": 0.9334,
+      "false_alarm_rate": 0.15,
+      "miss_rate": 0.1,
+      "tiny_miss_rate": 0.10810810810810811
+    },
+    {
+      "category": "candle",
+      "shot": 4,
+      "seed": 1,
+      "method": "maximum",
+      "auroc": 0.9109999999999999,
+      "false_alarm_rate": 0.06,
+      "miss_rate": 0.37,
+      "tiny_miss_rate": 0.32432432432432434
+    },
+    {
+      "category": "capsules",
+      "shot": 4,
+      "seed": 1,
+      "method": "control",
+      "auroc": 0.9808333333333332,
+      "false_alarm_rate": 0.06666666666666667,
+      "miss_rate": 0.09,
+      "tiny_miss_rate": 0.20512820512820512
+    },
+    {
+      "category": "capsules",
+      "shot": 4,
+      "seed": 1,
+      "method": "maximum",
+      "auroc": 0.9586666666666667,
+      "false_alarm_rate": 0.06666666666666667,
+      "miss_rate": 0.21,
+      "tiny_miss_rate": 0.28205128205128205
+    },
+    {
+      "category": "cashew",
+      "shot": 4,
+      "seed": 1,
+      "method": "control",
+      "auroc": 0.9342,
+      "false_alarm_rate": 0.02,
+      "miss_rate": 0.35,
+      "tiny_miss_rate": 0.6052631578947368
+    },
+    {
+      "category": "cashew",
+      "shot": 4,
+      "seed": 1,
+      "method": "maximum",
+      "auroc": 0.8929999999999999,
+      "false_alarm_rate": 0.06,
+      "miss_rate": 0.4,
+      "tiny_miss_rate": 0.6052631578947368
+    },
+    {
+      "category": "chewinggum",
+      "shot": 4,
+      "seed": 1,
+      "method": "control",
+      "auroc": 0.9876,
+      "false_alarm_rate": 0.24,
+      "miss_rate": 0.01,
+      "tiny_miss_rate": 0.16666666666666666
+    },
+    {
+      "category": "chewinggum",
+      "shot": 4,
+      "seed": 1,
+      "method": "maximum",
+      "auroc": 0.9843999999999999,
+      "false_alarm_rate": 0.36,
+      "miss_rate": 0.01,
+      "tiny_miss_rate": 0.0
+    },
+    {
+      "category": "fryum",
+      "shot": 4,
+      "seed": 1,
+      "method": "control",
+      "auroc": 0.972,
+      "false_alarm_rate": 0.1,
+      "miss_rate": 0.08,
+      "tiny_miss_rate": 0.16666666666666666
+    },
+    {
+      "category": "fryum",
+      "shot": 4,
+      "seed": 1,
+      "method": "maximum",
+      "auroc": 0.9750000000000001,
+      "false_alarm_rate": 0.06,
+      "miss_rate": 0.09,
+      "tiny_miss_rate": 0.08333333333333333
+    },
+    {
+      "category": "pipe_fryum",
+      "shot": 4,
+      "seed": 1,
+      "method": "control",
+      "auroc": 0.9675999999999999,
+      "false_alarm_rate": 0.58,
+      "miss_rate": 0.0,
+      "tiny_miss_rate": 0.0
+    },
+    {
+      "category": "pipe_fryum",
+      "shot": 4,
+      "seed": 1,
+      "method": "maximum",
+      "auroc": 0.982,
+      "false_alarm_rate": 0.24,
+      "miss_rate": 0.0,
+      "tiny_miss_rate": 0.0
+    },
+    {
+      "category": "candle",
+      "shot": 4,
+      "seed": 2,
+      "method": "control",
+      "auroc": 0.934,
+      "false_alarm_rate": 0.22,
+      "miss_rate": 0.06,
+      "tiny_miss_rate": 0.05405405405405406
+    },
+    {
+      "category": "candle",
+      "shot": 4,
+      "seed": 2,
+      "method": "maximum",
+      "auroc": 0.9187,
+      "false_alarm_rate": 0.18,
+      "miss_rate": 0.13,
+      "tiny_miss_rate": 0.08108108108108109
+    },
+    {
+      "category": "capsules",
+      "shot": 4,
+      "seed": 2,
+      "method": "control",
+      "auroc": 0.9901666666666668,
+      "false_alarm_rate": 0.06666666666666667,
+      "miss_rate": 0.04,
+      "tiny_miss_rate": 0.07692307692307693
+    },
+    {
+      "category": "capsules",
+      "shot": 4,
+      "seed": 2,
+      "method": "maximum",
+      "auroc": 0.9881666666666667,
+      "false_alarm_rate": 0.06666666666666667,
+      "miss_rate": 0.02,
+      "tiny_miss_rate": 0.02564102564102564
+    },
+    {
+      "category": "cashew",
+      "shot": 4,
+      "seed": 2,
+      "method": "control",
+      "auroc": 0.9316000000000001,
+      "false_alarm_rate": 0.04,
+      "miss_rate": 0.41,
+      "tiny_miss_rate": 0.7368421052631579
+    },
+    {
+      "category": "cashew",
+      "shot": 4,
+      "seed": 2,
+      "method": "maximum",
+      "auroc": 0.9084,
+      "false_alarm_rate": 0.06,
+      "miss_rate": 0.3,
+      "tiny_miss_rate": 0.5789473684210527
+    },
+    {
+      "category": "chewinggum",
+      "shot": 4,
+      "seed": 2,
+      "method": "control",
+      "auroc": 0.994,
+      "false_alarm_rate": 0.16,
+      "miss_rate": 0.01,
+      "tiny_miss_rate": 0.16666666666666666
+    },
+    {
+      "category": "chewinggum",
+      "shot": 4,
+      "seed": 2,
+      "method": "maximum",
+      "auroc": 0.9912000000000001,
+      "false_alarm_rate": 0.1,
+      "miss_rate": 0.04,
+      "tiny_miss_rate": 0.16666666666666666
+    },
+    {
+      "category": "fryum",
+      "shot": 4,
+      "seed": 2,
+      "method": "control",
+      "auroc": 0.9838,
+      "false_alarm_rate": 0.02,
+      "miss_rate": 0.11,
+      "tiny_miss_rate": 0.2222222222222222
+    },
+    {
+      "category": "fryum",
+      "shot": 4,
+      "seed": 2,
+      "method": "maximum",
+      "auroc": 0.9785999999999999,
+      "false_alarm_rate": 0.06,
+      "miss_rate": 0.08,
+      "tiny_miss_rate": 0.08333333333333333
+    },
+    {
+      "category": "pipe_fryum",
+      "shot": 4,
+      "seed": 2,
+      "method": "control",
+      "auroc": 0.9858,
+      "false_alarm_rate": 0.36,
+      "miss_rate": 0.0,
+      "tiny_miss_rate": 0.0
+    },
+    {
+      "category": "pipe_fryum",
+      "shot": 4,
+      "seed": 2,
+      "method": "maximum",
+      "auroc": 0.9956,
+      "false_alarm_rate": 0.16,
+      "miss_rate": 0.0,
+      "tiny_miss_rate": 0.0
+    },
+    {
+      "category": "candle",
+      "shot": 8,
+      "seed": 0,
+      "method": "control",
+      "auroc": 0.9357,
+      "false_alarm_rate": 0.15,
+      "miss_rate": 0.09,
+      "tiny_miss_rate": 0.10810810810810811
+    },
+    {
+      "category": "candle",
+      "shot": 8,
+      "seed": 0,
+      "method": "maximum",
+      "auroc": 0.916,
+      "false_alarm_rate": 0.07,
+      "miss_rate": 0.26,
+      "tiny_miss_rate": 0.32432432432432434
+    },
+    {
+      "category": "capsules",
+      "shot": 8,
+      "seed": 0,
+      "method": "control",
+      "auroc": 0.9826666666666667,
+      "false_alarm_rate": 0.06666666666666667,
+      "miss_rate": 0.11,
+      "tiny_miss_rate": 0.23076923076923078
+    },
+    {
+      "category": "capsules",
+      "shot": 8,
+      "seed": 0,
+      "method": "maximum",
+      "auroc": 0.9678333333333333,
+      "false_alarm_rate": 0.08333333333333333,
+      "miss_rate": 0.11,
+      "tiny_miss_rate": 0.23076923076923078
+    },
+    {
+      "category": "cashew",
+      "shot": 8,
+      "seed": 0,
+      "method": "control",
+      "auroc": 0.9564,
+      "false_alarm_rate": 0.02,
+      "miss_rate": 0.35,
+      "tiny_miss_rate": 0.6578947368421053
+    },
+    {
+      "category": "cashew",
+      "shot": 8,
+      "seed": 0,
+      "method": "maximum",
+      "auroc": 0.9214,
+      "false_alarm_rate": 0.08,
+      "miss_rate": 0.31,
+      "tiny_miss_rate": 0.5
+    },
+    {
+      "category": "chewinggum",
+      "shot": 8,
+      "seed": 0,
+      "method": "control",
+      "auroc": 0.99,
+      "false_alarm_rate": 0.44,
+      "miss_rate": 0.01,
+      "tiny_miss_rate": 0.16666666666666666
+    },
+    {
+      "category": "chewinggum",
+      "shot": 8,
+      "seed": 0,
+      "method": "maximum",
+      "auroc": 0.9842000000000001,
+      "false_alarm_rate": 0.12,
+      "miss_rate": 0.01,
+      "tiny_miss_rate": 0.0
+    },
+    {
+      "category": "fryum",
+      "shot": 8,
+      "seed": 0,
+      "method": "control",
+      "auroc": 0.9778,
+      "false_alarm_rate": 0.22,
+      "miss_rate": 0.04,
+      "tiny_miss_rate": 0.1111111111111111
+    },
+    {
+      "category": "fryum",
+      "shot": 8,
+      "seed": 0,
+      "method": "maximum",
+      "auroc": 0.9663999999999999,
+      "false_alarm_rate": 0.08,
+      "miss_rate": 0.14,
+      "tiny_miss_rate": 0.19444444444444445
+    },
+    {
+      "category": "pipe_fryum",
+      "shot": 8,
+      "seed": 0,
+      "method": "control",
+      "auroc": 0.9653999999999999,
+      "false_alarm_rate": 0.42,
+      "miss_rate": 0.0,
+      "tiny_miss_rate": 0.0
+    },
+    {
+      "category": "pipe_fryum",
+      "shot": 8,
+      "seed": 0,
+      "method": "maximum",
+      "auroc": 0.98,
+      "false_alarm_rate": 0.24,
+      "miss_rate": 0.01,
+      "tiny_miss_rate": 0.0
+    },
+    {
+      "category": "candle",
+      "shot": 8,
+      "seed": 1,
+      "method": "control",
+      "auroc": 0.9435,
+      "false_alarm_rate": 0.26,
+      "miss_rate": 0.05,
+      "tiny_miss_rate": 0.05405405405405406
+    },
+    {
+      "category": "candle",
+      "shot": 8,
+      "seed": 1,
+      "method": "maximum",
+      "auroc": 0.9288,
+      "false_alarm_rate": 0.08,
+      "miss_rate": 0.19,
+      "tiny_miss_rate": 0.13513513513513514
+    },
+    {
+      "category": "capsules",
+      "shot": 8,
+      "seed": 1,
+      "method": "control",
+      "auroc": 0.9935,
+      "false_alarm_rate": 0.016666666666666666,
+      "miss_rate": 0.08,
+      "tiny_miss_rate": 0.15384615384615385
+    },
+    {
+      "category": "capsules",
+      "shot": 8,
+      "seed": 1,
+      "method": "maximum",
+      "auroc": 0.9798333333333332,
+      "false_alarm_rate": 0.0,
+      "miss_rate": 0.12,
+      "tiny_miss_rate": 0.23076923076923078
+    },
+    {
+      "category": "cashew",
+      "shot": 8,
+      "seed": 1,
+      "method": "control",
+      "auroc": 0.9612,
+      "false_alarm_rate": 0.04,
+      "miss_rate": 0.25,
+      "tiny_miss_rate": 0.5
+    },
+    {
+      "category": "cashew",
+      "shot": 8,
+      "seed": 1,
+      "method": "maximum",
+      "auroc": 0.9286,
+      "false_alarm_rate": 0.08,
+      "miss_rate": 0.17,
+      "tiny_miss_rate": 0.42105263157894735
+    },
+    {
+      "category": "chewinggum",
+      "shot": 8,
+      "seed": 1,
+      "method": "control",
+      "auroc": 0.9932000000000001,
+      "false_alarm_rate": 0.16,
+      "miss_rate": 0.01,
+      "tiny_miss_rate": 0.16666666666666666
+    },
+    {
+      "category": "chewinggum",
+      "shot": 8,
+      "seed": 1,
+      "method": "maximum",
+      "auroc": 0.9944,
+      "false_alarm_rate": 0.1,
+      "miss_rate": 0.04,
+      "tiny_miss_rate": 0.16666666666666666
+    },
+    {
+      "category": "fryum",
+      "shot": 8,
+      "seed": 1,
+      "method": "control",
+      "auroc": 0.9894,
+      "false_alarm_rate": 0.08,
+      "miss_rate": 0.05,
+      "tiny_miss_rate": 0.1111111111111111
+    },
+    {
+      "category": "fryum",
+      "shot": 8,
+      "seed": 1,
+      "method": "maximum",
+      "auroc": 0.9826,
+      "false_alarm_rate": 0.06,
+      "miss_rate": 0.06,
+      "tiny_miss_rate": 0.08333333333333333
+    },
+    {
+      "category": "pipe_fryum",
+      "shot": 8,
+      "seed": 1,
+      "method": "control",
+      "auroc": 0.9932000000000001,
+      "false_alarm_rate": 0.38,
+      "miss_rate": 0.0,
+      "tiny_miss_rate": 0.0
+    },
+    {
+      "category": "pipe_fryum",
+      "shot": 8,
+      "seed": 1,
+      "method": "maximum",
+      "auroc": 0.9932000000000001,
+      "false_alarm_rate": 0.28,
+      "miss_rate": 0.0,
+      "tiny_miss_rate": 0.0
+    },
+    {
+      "category": "candle",
+      "shot": 8,
+      "seed": 2,
+      "method": "control",
+      "auroc": 0.9359999999999999,
+      "false_alarm_rate": 0.24,
+      "miss_rate": 0.08,
+      "tiny_miss_rate": 0.05405405405405406
+    },
+    {
+      "category": "candle",
+      "shot": 8,
+      "seed": 2,
+      "method": "maximum",
+      "auroc": 0.916,
+      "false_alarm_rate": 0.06,
+      "miss_rate": 0.35,
+      "tiny_miss_rate": 0.2972972972972973
+    },
+    {
+      "category": "capsules",
+      "shot": 8,
+      "seed": 2,
+      "method": "control",
+      "auroc": 0.9788333333333333,
+      "false_alarm_rate": 0.05,
+      "miss_rate": 0.06,
+      "tiny_miss_rate": 0.1282051282051282
+    },
+    {
+      "category": "capsules",
+      "shot": 8,
+      "seed": 2,
+      "method": "maximum",
+      "auroc": 0.9556666666666667,
+      "false_alarm_rate": 0.05,
+      "miss_rate": 0.25,
+      "tiny_miss_rate": 0.4358974358974359
+    },
+    {
+      "category": "cashew",
+      "shot": 8,
+      "seed": 2,
+      "method": "control",
+      "auroc": 0.9421999999999999,
+      "false_alarm_rate": 0.02,
+      "miss_rate": 0.28,
+      "tiny_miss_rate": 0.6052631578947368
+    },
+    {
+      "category": "cashew",
+      "shot": 8,
+      "seed": 2,
+      "method": "maximum",
+      "auroc": 0.896,
+      "false_alarm_rate": 0.16,
+      "miss_rate": 0.21,
+      "tiny_miss_rate": 0.5526315789473685
+    },
+    {
+      "category": "chewinggum",
+      "shot": 8,
+      "seed": 2,
+      "method": "control",
+      "auroc": 0.9902,
+      "false_alarm_rate": 0.12,
+      "miss_rate": 0.02,
+      "tiny_miss_rate": 0.16666666666666666
+    },
+    {
+      "category": "chewinggum",
+      "shot": 8,
+      "seed": 2,
+      "method": "maximum",
+      "auroc": 0.9736,
+      "false_alarm_rate": 0.1,
+      "miss_rate": 0.02,
+      "tiny_miss_rate": 0.16666666666666666
+    },
+    {
+      "category": "fryum",
+      "shot": 8,
+      "seed": 2,
+      "method": "control",
+      "auroc": 0.9868,
+      "false_alarm_rate": 0.06,
+      "miss_rate": 0.05,
+      "tiny_miss_rate": 0.1388888888888889
+    },
+    {
+      "category": "fryum",
+      "shot": 8,
+      "seed": 2,
+      "method": "maximum",
+      "auroc": 0.9803999999999999,
+      "false_alarm_rate": 0.1,
+      "miss_rate": 0.07,
+      "tiny_miss_rate": 0.1111111111111111
+    },
+    {
+      "category": "pipe_fryum",
+      "shot": 8,
+      "seed": 2,
+      "method": "control",
+      "auroc": 0.96,
+      "false_alarm_rate": 0.2,
+      "miss_rate": 0.04,
+      "tiny_miss_rate": 0.07692307692307693
+    },
+    {
+      "category": "pipe_fryum",
+      "shot": 8,
+      "seed": 2,
+      "method": "maximum",
+      "auroc": 0.9608000000000001,
+      "false_alarm_rate": 0.14,
+      "miss_rate": 0.11,
+      "tiny_miss_rate": 0.05128205128205128
+    }
+  ],
+  "fixed_cases": [
+    {
+      "category": "candle",
+      "shot": 1,
+      "seed": 0,
+      "path": "bad/039.JPG",
+      "label": 1,
+      "tiny": false,
+      "control_score": 0.17867295308546585,
+      "control_threshold": 0.23801264559680768,
+      "peak_score": 0.21800023317337036,
+      "peak_threshold": 0.32918858528137207,
+      "control_ng": false,
+      "peak_ng": false
+    },
+    {
+      "category": "capsules",
+      "shot": 1,
+      "seed": 0,
+      "path": "bad/087.JPG",
+      "label": 1,
+      "tiny": true,
+      "control_score": 0.17148648897806804,
+      "control_threshold": 0.17994688093662264,
+      "peak_score": 0.25722286105155945,
+      "peak_threshold": 0.2850074887275696,
+      "control_ng": false,
+      "peak_ng": false
+    },
+    {
+      "category": "cashew",
+      "shot": 1,
+      "seed": 0,
+      "path": "bad/063.JPG",
+      "label": 1,
+      "tiny": true,
+      "control_score": 0.15832124650478363,
+      "control_threshold": 0.21386615946888923,
+      "peak_score": 0.18343821167945862,
+      "peak_threshold": 0.2920242100954056,
+      "control_ng": false,
+      "peak_ng": false
+    },
+    {
+      "category": "chewinggum",
+      "shot": 1,
+      "seed": 0,
+      "path": "bad/033.JPG",
+      "label": 1,
+      "tiny": true,
+      "control_score": 0.1855961481730143,
+      "control_threshold": 0.19137545277674994,
+      "peak_score": 0.32194751501083374,
+      "peak_threshold": 0.2850791543722153,
+      "control_ng": false,
+      "peak_ng": true
+    },
+    {
+      "category": "fryum",
+      "shot": 1,
+      "seed": 0,
+      "path": "bad/031.JPG",
+      "label": 1,
+      "tiny": true,
+      "control_score": 0.14128681619962055,
+      "control_threshold": 0.16869134773810707,
+      "peak_score": 0.33656641840934753,
+      "peak_threshold": 0.2979200899600983,
+      "control_ng": false,
+      "peak_ng": true
+    }
+  ]
+}

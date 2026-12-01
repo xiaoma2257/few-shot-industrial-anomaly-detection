@@ -1,0 +1,129 @@
+{
+  "replicates": 5000,
+  "rng_seed": 3201,
+  "supports": {
+    "candle": {
+      "normal": 100,
+      "tiny": 37
+    },
+    "capsules": {
+      "normal": 60,
+      "tiny": 39
+    },
+    "cashew": {
+      "normal": 50,
+      "tiny": 38
+    },
+    "chewinggum": {
+      "normal": 50,
+      "tiny": 6
+    },
+    "fryum": {
+      "normal": 50,
+      "tiny": 36
+    },
+    "pipe_fryum": {
+      "normal": 50,
+      "tiny": 39
+    }
+  },
+  "contrasts": [
+    {
+      "contrast": "official_average_minus_448",
+      "observed": 0.05007385928438557,
+      "bootstrap_percentiles_95": [
+        -0.0001468784911766629,
+        0.0886224492035896
+      ],
+      "by_category": {
+        "candle": 0.04504504504504503,
+        "capsules": 0.16239316239316226,
+        "cashew": 0.04385964912280704,
+        "chewinggum": 0.0,
+        "fryum": 0.08333333333333348,
+        "pipe_fryum": -0.03418803418803423
+      },
+      "leave_one_category_out": {
+        "candle": 0.05107962213225371,
+        "capsules": 0.027609998662630263,
+        "cashew": 0.05131670131670131,
+        "chewinggum": 0.06008863114126271,
+        "fryum": 0.04342196447459602,
+        "pipe_fryum": 0.06692623797886957
+      }
+    },
+    {
+      "contrast": "fusion_average_minus_448",
+      "observed": 0.011635285758092806,
+      "bootstrap_percentiles_95": [
+        -0.013176144261670547,
+        0.07073466009869533
+      ],
+      "by_category": {
+        "candle": 0.03603603603603611,
+        "capsules": 0.10256410256410264,
+        "cashew": -0.04385964912280704,
+        "chewinggum": 0.0,
+        "fryum": 0.0092592592592593,
+        "pipe_fryum": -0.03418803418803423
+      },
+      "leave_one_category_out": {
+        "candle": 0.006755135702504134,
+        "capsules": -0.006550477603109173,
+        "cashew": 0.022734272734272764,
+        "chewinggum": 0.013962342909711356,
+        "fryum": 0.012110491057859496,
+        "pipe_fryum": 0.020799949747318202
+      }
+    },
+    {
+      "contrast": "fusion_average_minus_672",
+      "observed": 0.024661976416362474,
+      "bootstrap_percentiles_95": [
+        -0.01571495162503922,
+        0.07139314162340478
+      ],
+      "by_category": {
+        "candle": 0.03603603603603611,
+        "capsules": -0.03418803418803418,
+        "cashew": 0.08771929824561392,
+        "chewinggum": -0.05555555555555558,
+        "fryum": 0.03703703703703709,
+        "pipe_fryum": 0.07692307692307693
+      },
+      "leave_one_category_out": {
+        "candle": 0.022387164492427634,
+        "capsules": 0.03643197853724169,
+        "cashew": 0.012050512050512075,
+        "chewinggum": 0.04070548281074597,
+        "fryum": 0.02218696429222744,
+        "pipe_fryum": 0.014209756315019473
+      }
+    },
+    {
+      "contrast": "fusion_minus_official_at_average",
+      "observed": -0.005977299836948835,
+      "bootstrap_percentiles_95": [
+        -0.02086336505196155,
+        0.05849722867266709
+      ],
+      "by_category": {
+        "candle": 0.03603603603603611,
+        "capsules": -0.017094017094017033,
+        "cashew": -0.026315789473684292,
+        "chewinggum": 0.0,
+        "fryum": -0.03703703703703698,
+        "pipe_fryum": 0.008547008547008572
+      },
+      "leave_one_category_out": {
+        "candle": -0.014379967011545947,
+        "capsules": -0.0037539563855353173,
+        "cashew": -0.0019096019096018658,
+        "chewinggum": -0.007172759804338724,
+        "fryum": 0.0002346476030686717,
+        "pipe_fryum": -0.008882161513740439
+      }
+    }
+  ],
+  "scope": "Resample normal and tiny images separately within category. Each draw is shared across every condition and seed. Recompute the empirical 5% false-alarm cutoff. The six categories and reference seeds are fixed; these intervals describe sensitivity to observed test images, not generalization to new categories."
+}

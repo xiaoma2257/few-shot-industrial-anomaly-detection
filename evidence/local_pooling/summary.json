@@ -1,0 +1,35 @@
+[
+  {
+    "rule": "top1pct",
+    "image_auc": 0.9509277777777777,
+    "image_auc_seed_sd": 0.007870563614185347,
+    "normal_fpr": 0.1333333333333333,
+    "normal_fpr_seed_sd": 0.008940820521906156,
+    "tiny_miss": 0.2893328551223288,
+    "tiny_miss_seed_sd": 0.0316115715114503,
+    "recall_fpr5": 0.666254479850971,
+    "recall_fpr5_seed_sd": 0.06550544444658052
+  },
+  {
+    "rule": "peak",
+    "image_auc": 0.9254925925925926,
+    "image_auc_seed_sd": 0.015624301795099903,
+    "normal_fpr": 0.08981481481481483,
+    "normal_fpr_seed_sd": 0.024345337813450635,
+    "tiny_miss": 0.3721396835431923,
+    "tiny_miss_seed_sd": 0.08801123671871362,
+    "recall_fpr5": 0.5942654868093465,
+    "recall_fpr5_seed_sd": 0.07425930382368415
+  },
+  {
+    "rule": "local2x2",
+    "image_auc": 0.9628981481481481,
+    "image_auc_seed_sd": 0.007232693975270675,
+    "normal_fpr": 0.13592592592592592,
+    "normal_fpr_seed_sd": 0.025653997193740792,
+    "tiny_miss": 0.24319494933530025,
+    "tiny_miss_seed_sd": 0.06137873640054573,
+    "recall_fpr5": 0.7267829570461148,
+    "recall_fpr5_seed_sd": 0.025193679919693696
+  }
+]

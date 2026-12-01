@@ -1,0 +1,8 @@
+{
+  "question": "Does scoring a single strongly anomalous patch recover tiny defects that are diluted by the top-one-percent mean?",
+  "candidate": "Maximum raw fusion patch distance. One fixed candidate, chosen from the previously documented dilution mechanism.",
+  "control": "Existing fusion patch maps and top-one-percent image score.",
+  "unchanged": ["reference images", "fusion weights", "PCA foreground mask", "448 geometry", "patch maps", "normal-only calibration at the 95th percentile"],
+  "assessment": "All 72 category-shot-seed settings, including all previously identified hard cases. Report AUROC, false positives, misses and tiny-defect misses with no optimization on test labels.",
+  "interpretation": "Exploratory post-hoc diagnostic on a benchmark whose failure cases were previously inspected. A production scoring change requires separate validation."
+}

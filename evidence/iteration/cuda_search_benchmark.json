@@ -1,0 +1,1220 @@
+{
+  "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "input_short_edge": 448,
+  "cpu_threads": 4,
+  "warmup_per_backend_and_group": 5,
+  "query_scope": "Decode through final score and heatmap, weights loaded and indexes resident",
+  "memory_scope": "Peak PyTorch allocations. CPU-search estimate subtracts unused resident CUDA bank to reflect the paired timing process.",
+  "rows": [
+    {
+      "category": "candle",
+      "shot": 1,
+      "image": "candle\\train\\good\\0051.JPG",
+      "cpu_ms": 78.46439999957511,
+      "cuda_ms": 47.966099999939615,
+      "cpu_search_gpu_allocated_bytes": 122107392,
+      "cuda_search_gpu_allocated_bytes": 151727616,
+      "cuda_bank_bytes": 27525120
+    },
+    {
+      "category": "candle",
+      "shot": 1,
+      "image": "candle\\train\\good\\0052.JPG",
+      "cpu_ms": 75.40179999978136,
+      "cuda_ms": 52.78160000034404,
+      "cpu_search_gpu_allocated_bytes": 122107392,
+      "cuda_search_gpu_allocated_bytes": 152413696,
+      "cuda_bank_bytes": 27525120
+    },
+    {
+      "category": "candle",
+      "shot": 1,
+      "image": "candle\\train\\good\\0053.JPG",
+      "cpu_ms": 78.8178999991942,
+      "cuda_ms": 50.50970000047528,
+      "cpu_search_gpu_allocated_bytes": 122107392,
+      "cuda_search_gpu_allocated_bytes": 152139264,
+      "cuda_bank_bytes": 27525120
+    },
+    {
+      "category": "candle",
+      "shot": 1,
+      "image": "candle\\train\\good\\0054.JPG",
+      "cpu_ms": 79.4199000001754,
+      "cuda_ms": 49.24829999981739,
+      "cpu_search_gpu_allocated_bytes": 122107392,
+      "cuda_search_gpu_allocated_bytes": 152276480,
+      "cuda_bank_bytes": 27525120
+    },
+    {
+      "category": "candle",
+      "shot": 1,
+      "image": "candle\\train\\good\\0055.JPG",
+      "cpu_ms": 84.83319999959349,
+      "cuda_ms": 45.01629999958823,
+      "cpu_search_gpu_allocated_bytes": 122107392,
+      "cuda_search_gpu_allocated_bytes": 152002048,
+      "cuda_bank_bytes": 27525120
+    },
+    {
+      "category": "candle",
+      "shot": 1,
+      "image": "candle\\train\\good\\0056.JPG",
+      "cpu_ms": 81.554800000049,
+      "cuda_ms": 46.85890000018844,
+      "cpu_search_gpu_allocated_bytes": 122107392,
+      "cuda_search_gpu_allocated_bytes": 152070656,
+      "cuda_bank_bytes": 27525120
+    },
+    {
+      "category": "candle",
+      "shot": 1,
+      "image": "candle\\train\\good\\0057.JPG",
+      "cpu_ms": 81.5573999998378,
+      "cuda_ms": 47.73569999997562,
+      "cpu_search_gpu_allocated_bytes": 122107392,
+      "cuda_search_gpu_allocated_bytes": 152276480,
+      "cuda_bank_bytes": 27525120
+    },
+    {
+      "category": "candle",
+      "shot": 1,
+      "image": "candle\\train\\good\\0058.JPG",
+      "cpu_ms": 82.1882000000187,
+      "cuda_ms": 45.775599999615224,
+      "cpu_search_gpu_allocated_bytes": 122107392,
+      "cuda_search_gpu_allocated_bytes": 152036352,
+      "cuda_bank_bytes": 27525120
+    },
+    {
+      "category": "candle",
+      "shot": 1,
+      "image": "candle\\train\\good\\0059.JPG",
+      "cpu_ms": 79.11440000043513,
+      "cuda_ms": 48.879300000407966,
+      "cpu_search_gpu_allocated_bytes": 122107392,
+      "cuda_search_gpu_allocated_bytes": 152345088,
+      "cuda_bank_bytes": 27525120
+    },
+    {
+      "category": "candle",
+      "shot": 1,
+      "image": "candle\\train\\good\\0060.JPG",
+      "cpu_ms": 81.88679999966553,
+      "cuda_ms": 48.35379999985889,
+      "cpu_search_gpu_allocated_bytes": 122107392,
+      "cuda_search_gpu_allocated_bytes": 152242176,
+      "cuda_bank_bytes": 27525120
+    },
+    {
+      "category": "candle",
+      "shot": 8,
+      "image": "candle\\train\\good\\0051.JPG",
+      "cpu_ms": 314.13440000051196,
+      "cuda_ms": 50.983100000848935,
+      "cpu_search_gpu_allocated_bytes": 123044864,
+      "cuda_search_gpu_allocated_bytes": 360283136,
+      "cuda_bank_bytes": 220200960
+    },
+    {
+      "category": "candle",
+      "shot": 8,
+      "image": "candle\\train\\good\\0052.JPG",
+      "cpu_ms": 340.28179999950225,
+      "cuda_ms": 49.92599999968661,
+      "cpu_search_gpu_allocated_bytes": 123044864,
+      "cuda_search_gpu_allocated_bytes": 362665984,
+      "cuda_bank_bytes": 220200960
+    },
+    {
+      "category": "candle",
+      "shot": 8,
+      "image": "candle\\train\\good\\0053.JPG",
+      "cpu_ms": 330.8750999995027,
+      "cuda_ms": 53.08939999940776,
+      "cpu_search_gpu_allocated_bytes": 123044864,
+      "cuda_search_gpu_allocated_bytes": 361088000,
+      "cuda_bank_bytes": 220200960
+    },
+    {
+      "category": "candle",
+      "shot": 8,
+      "image": "candle\\train\\good\\0054.JPG",
+      "cpu_ms": 330.6523000001107,
+      "cuda_ms": 52.6692000003095,
+      "cpu_search_gpu_allocated_bytes": 123044864,
+      "cuda_search_gpu_allocated_bytes": 361356288,
+      "cuda_bank_bytes": 220200960
+    },
+    {
+      "category": "candle",
+      "shot": 8,
+      "image": "candle\\train\\good\\0055.JPG",
+      "cpu_ms": 321.2547999992239,
+      "cuda_ms": 59.57279999984166,
+      "cpu_search_gpu_allocated_bytes": 123044864,
+      "cuda_search_gpu_allocated_bytes": 360819712,
+      "cuda_bank_bytes": 220200960
+    },
+    {
+      "category": "candle",
+      "shot": 8,
+      "image": "candle\\train\\good\\0056.JPG",
+      "cpu_ms": 333.188099999461,
+      "cuda_ms": 56.73800000022311,
+      "cpu_search_gpu_allocated_bytes": 123044864,
+      "cuda_search_gpu_allocated_bytes": 360953856,
+      "cuda_bank_bytes": 220200960
+    },
+    {
+      "category": "candle",
+      "shot": 8,
+      "image": "candle\\train\\good\\0057.JPG",
+      "cpu_ms": 323.01860000006855,
+      "cuda_ms": 57.89820000063628,
+      "cpu_search_gpu_allocated_bytes": 123044864,
+      "cuda_search_gpu_allocated_bytes": 361356288,
+      "cuda_bank_bytes": 220200960
+    },
+    {
+      "category": "candle",
+      "shot": 8,
+      "image": "candle\\train\\good\\0058.JPG",
+      "cpu_ms": 328.3825999997134,
+      "cuda_ms": 56.08200000006036,
+      "cpu_search_gpu_allocated_bytes": 123044864,
+      "cuda_search_gpu_allocated_bytes": 360886784,
+      "cuda_bank_bytes": 220200960
+    },
+    {
+      "category": "candle",
+      "shot": 8,
+      "image": "candle\\train\\good\\0059.JPG",
+      "cpu_ms": 324.70029999967664,
+      "cuda_ms": 59.20499999956519,
+      "cpu_search_gpu_allocated_bytes": 123044864,
+      "cuda_search_gpu_allocated_bytes": 361490432,
+      "cuda_bank_bytes": 220200960
+    },
+    {
+      "category": "candle",
+      "shot": 8,
+      "image": "candle\\train\\good\\0060.JPG",
+      "cpu_ms": 324.0455999994083,
+      "cuda_ms": 56.26899999970192,
+      "cpu_search_gpu_allocated_bytes": 123044864,
+      "cuda_search_gpu_allocated_bytes": 361289216,
+      "cuda_bank_bytes": 220200960
+    },
+    {
+      "category": "capsules",
+      "shot": 1,
+      "image": "capsules\\train\\good\\051.JPG",
+      "cpu_ms": 132.84360000034212,
+      "cuda_ms": 61.45790000027773,
+      "cpu_search_gpu_allocated_bytes": 129203712,
+      "cuda_search_gpu_allocated_bytes": 183433728,
+      "cuda_bank_bytes": 37748736
+    },
+    {
+      "category": "capsules",
+      "shot": 1,
+      "image": "capsules\\train\\good\\052.JPG",
+      "cpu_ms": 118.16660000022239,
+      "cuda_ms": 673.4574000001885,
+      "cpu_search_gpu_allocated_bytes": 129203712,
+      "cuda_search_gpu_allocated_bytes": 180531712,
+      "cuda_bank_bytes": 37748736
+    },
+    {
+      "category": "capsules",
+      "shot": 1,
+      "image": "capsules\\train\\good\\053.JPG",
+      "cpu_ms": 128.02779999947234,
+      "cuda_ms": 61.658900000111316,
+      "cpu_search_gpu_allocated_bytes": 129203712,
+      "cuda_search_gpu_allocated_bytes": 181711360,
+      "cuda_bank_bytes": 37748736
+    },
+    {
+      "category": "capsules",
+      "shot": 1,
+      "image": "capsules\\train\\good\\054.JPG",
+      "cpu_ms": 130.65310000001773,
+      "cuda_ms": 62.61180000001332,
+      "cpu_search_gpu_allocated_bytes": 129203712,
+      "cuda_search_gpu_allocated_bytes": 183335424,
+      "cuda_bank_bytes": 37748736
+    },
+    {
+      "category": "capsules",
+      "shot": 1,
+      "image": "capsules\\train\\good\\055.JPG",
+      "cpu_ms": 131.56640000033804,
+      "cuda_ms": 60.899699999936274,
+      "cpu_search_gpu_allocated_bytes": 129203712,
+      "cuda_search_gpu_allocated_bytes": 180138496,
+      "cuda_bank_bytes": 37748736
+    },
+    {
+      "category": "capsules",
+      "shot": 1,
+      "image": "capsules\\train\\good\\056.JPG",
+      "cpu_ms": 124.2722999995749,
+      "cuda_ms": 61.5060000000085,
+      "cpu_search_gpu_allocated_bytes": 129203712,
+      "cuda_search_gpu_allocated_bytes": 181367296,
+      "cuda_bank_bytes": 37748736
+    },
+    {
+      "category": "capsules",
+      "shot": 1,
+      "image": "capsules\\train\\good\\057.JPG",
+      "cpu_ms": 130.75949999984005,
+      "cuda_ms": 64.16960000024119,
+      "cpu_search_gpu_allocated_bytes": 129203712,
+      "cuda_search_gpu_allocated_bytes": 181858816,
+      "cuda_bank_bytes": 37748736
+    },
+    {
+      "category": "capsules",
+      "shot": 1,
+      "image": "capsules\\train\\good\\058.JPG",
+      "cpu_ms": 128.85970000024827,
+      "cuda_ms": 70.9686000000147,
+      "cpu_search_gpu_allocated_bytes": 129203712,
+      "cuda_search_gpu_allocated_bytes": 181613056,
+      "cuda_bank_bytes": 37748736
+    },
+    {
+      "category": "capsules",
+      "shot": 1,
+      "image": "capsules\\train\\good\\059.JPG",
+      "cpu_ms": 133.63769999978103,
+      "cuda_ms": 66.22990000050777,
+      "cpu_search_gpu_allocated_bytes": 129203712,
+      "cuda_search_gpu_allocated_bytes": 183482880,
+      "cuda_bank_bytes": 37748736
+    },
+    {
+      "category": "capsules",
+      "shot": 1,
+      "image": "capsules\\train\\good\\060.JPG",
+      "cpu_ms": 136.7523999997502,
+      "cuda_ms": 69.87320000007458,
+      "cpu_search_gpu_allocated_bytes": 129203712,
+      "cuda_search_gpu_allocated_bytes": 181711360,
+      "cuda_bank_bytes": 37748736
+    },
+    {
+      "category": "capsules",
+      "shot": 8,
+      "image": "capsules\\train\\good\\051.JPG",
+      "cpu_ms": 567.1734999996261,
+      "cuda_ms": 72.50240000030317,
+      "cpu_search_gpu_allocated_bytes": 129203712,
+      "cuda_search_gpu_allocated_bytes": 460700160,
+      "cuda_bank_bytes": 301989888
+    },
+    {
+      "category": "capsules",
+      "shot": 8,
+      "image": "capsules\\train\\good\\052.JPG",
+      "cpu_ms": 521.9537999992099,
+      "cuda_ms": 73.55600000028062,
+      "cpu_search_gpu_allocated_bytes": 129203712,
+      "cuda_search_gpu_allocated_bytes": 456831488,
+      "cuda_bank_bytes": 301989888
+    },
+    {
+      "category": "capsules",
+      "shot": 8,
+      "image": "capsules\\train\\good\\053.JPG",
+      "cpu_ms": 563.8883999999962,
+      "cuda_ms": 71.07339999947726,
+      "cpu_search_gpu_allocated_bytes": 129203712,
+      "cuda_search_gpu_allocated_bytes": 458404352,
+      "cuda_bank_bytes": 301989888
+    },
+    {
+      "category": "capsules",
+      "shot": 8,
+      "image": "capsules\\train\\good\\054.JPG",
+      "cpu_ms": 623.6267999993288,
+      "cuda_ms": 86.22599999944214,
+      "cpu_search_gpu_allocated_bytes": 129203712,
+      "cuda_search_gpu_allocated_bytes": 460569088,
+      "cuda_bank_bytes": 301989888
+    },
+    {
+      "category": "capsules",
+      "shot": 8,
+      "image": "capsules\\train\\good\\055.JPG",
+      "cpu_ms": 559.0907000005245,
+      "cuda_ms": 76.36259999981121,
+      "cpu_search_gpu_allocated_bytes": 129203712,
+      "cuda_search_gpu_allocated_bytes": 456307200,
+      "cuda_bank_bytes": 301989888
+    },
+    {
+      "category": "capsules",
+      "shot": 8,
+      "image": "capsules\\train\\good\\056.JPG",
+      "cpu_ms": 566.6903999999704,
+      "cuda_ms": 72.93690000005881,
+      "cpu_search_gpu_allocated_bytes": 129203712,
+      "cuda_search_gpu_allocated_bytes": 457945600,
+      "cuda_bank_bytes": 301989888
+    },
+    {
+      "category": "capsules",
+      "shot": 8,
+      "image": "capsules\\train\\good\\057.JPG",
+      "cpu_ms": 589.4971999996415,
+      "cuda_ms": 111.3351000003604,
+      "cpu_search_gpu_allocated_bytes": 129203712,
+      "cuda_search_gpu_allocated_bytes": 458600960,
+      "cuda_bank_bytes": 301989888
+    },
+    {
+      "category": "capsules",
+      "shot": 8,
+      "image": "capsules\\train\\good\\058.JPG",
+      "cpu_ms": 590.8134000001155,
+      "cuda_ms": 119.36010000044917,
+      "cpu_search_gpu_allocated_bytes": 129203712,
+      "cuda_search_gpu_allocated_bytes": 458273280,
+      "cuda_bank_bytes": 301989888
+    },
+    {
+      "category": "capsules",
+      "shot": 8,
+      "image": "capsules\\train\\good\\059.JPG",
+      "cpu_ms": 573.5318999995798,
+      "cuda_ms": 83.65439999943192,
+      "cpu_search_gpu_allocated_bytes": 129203712,
+      "cuda_search_gpu_allocated_bytes": 460765696,
+      "cuda_bank_bytes": 301989888
+    },
+    {
+      "category": "capsules",
+      "shot": 8,
+      "image": "capsules\\train\\good\\060.JPG",
+      "cpu_ms": 561.6754000002402,
+      "cuda_ms": 86.0037000002194,
+      "cpu_search_gpu_allocated_bytes": 129203712,
+      "cuda_search_gpu_allocated_bytes": 458404352,
+      "cuda_bank_bytes": 301989888
+    },
+    {
+      "category": "cashew",
+      "shot": 1,
+      "image": "cashew\\train\\good\\048.JPG",
+      "cpu_ms": 104.75279999991471,
+      "cuda_ms": 47.31579999952373,
+      "cpu_search_gpu_allocated_bytes": 120120320,
+      "cuda_search_gpu_allocated_bytes": 146859008,
+      "cuda_bank_bytes": 26738688
+    },
+    {
+      "category": "cashew",
+      "shot": 1,
+      "image": "cashew\\train\\good\\049.JPG",
+      "cpu_ms": 102.66630000023724,
+      "cuda_ms": 214.93220000047586,
+      "cpu_search_gpu_allocated_bytes": 120120320,
+      "cuda_search_gpu_allocated_bytes": 146859008,
+      "cuda_bank_bytes": 26738688
+    },
+    {
+      "category": "cashew",
+      "shot": 1,
+      "image": "cashew\\train\\good\\051.JPG",
+      "cpu_ms": 115.09289999958128,
+      "cuda_ms": 47.78900000019348,
+      "cpu_search_gpu_allocated_bytes": 120120320,
+      "cuda_search_gpu_allocated_bytes": 146859008,
+      "cuda_bank_bytes": 26738688
+    },
+    {
+      "category": "cashew",
+      "shot": 1,
+      "image": "cashew\\train\\good\\052.JPG",
+      "cpu_ms": 111.43670000001293,
+      "cuda_ms": 48.66469999979017,
+      "cpu_search_gpu_allocated_bytes": 120120320,
+      "cuda_search_gpu_allocated_bytes": 146859008,
+      "cuda_bank_bytes": 26738688
+    },
+    {
+      "category": "cashew",
+      "shot": 1,
+      "image": "cashew\\train\\good\\053.JPG",
+      "cpu_ms": 113.12850000012986,
+      "cuda_ms": 47.845500000221364,
+      "cpu_search_gpu_allocated_bytes": 120120320,
+      "cuda_search_gpu_allocated_bytes": 146859008,
+      "cuda_bank_bytes": 26738688
+    },
+    {
+      "category": "cashew",
+      "shot": 1,
+      "image": "cashew\\train\\good\\054.JPG",
+      "cpu_ms": 112.37770000025193,
+      "cuda_ms": 50.04709999957413,
+      "cpu_search_gpu_allocated_bytes": 120120320,
+      "cuda_search_gpu_allocated_bytes": 146859008,
+      "cuda_bank_bytes": 26738688
+    },
+    {
+      "category": "cashew",
+      "shot": 1,
+      "image": "cashew\\train\\good\\055.JPG",
+      "cpu_ms": 119.71749999975145,
+      "cuda_ms": 53.73920000056387,
+      "cpu_search_gpu_allocated_bytes": 120120320,
+      "cuda_search_gpu_allocated_bytes": 146859008,
+      "cuda_bank_bytes": 26738688
+    },
+    {
+      "category": "cashew",
+      "shot": 1,
+      "image": "cashew\\train\\good\\056.JPG",
+      "cpu_ms": 113.07829999987007,
+      "cuda_ms": 49.890500000401516,
+      "cpu_search_gpu_allocated_bytes": 120120320,
+      "cuda_search_gpu_allocated_bytes": 146859008,
+      "cuda_bank_bytes": 26738688
+    },
+    {
+      "category": "cashew",
+      "shot": 1,
+      "image": "cashew\\train\\good\\057.JPG",
+      "cpu_ms": 122.44139999984327,
+      "cuda_ms": 50.7672999992792,
+      "cpu_search_gpu_allocated_bytes": 120120320,
+      "cuda_search_gpu_allocated_bytes": 146859008,
+      "cuda_bank_bytes": 26738688
+    },
+    {
+      "category": "cashew",
+      "shot": 1,
+      "image": "cashew\\train\\good\\058.JPG",
+      "cpu_ms": 115.59599999964121,
+      "cuda_ms": 54.68159999963973,
+      "cpu_search_gpu_allocated_bytes": 120120320,
+      "cuda_search_gpu_allocated_bytes": 146859008,
+      "cuda_bank_bytes": 26738688
+    },
+    {
+      "category": "cashew",
+      "shot": 8,
+      "image": "cashew\\train\\good\\048.JPG",
+      "cpu_ms": 1025.9273000001485,
+      "cuda_ms": 50.31039999994391,
+      "cpu_search_gpu_allocated_bytes": 120422912,
+      "cuda_search_gpu_allocated_bytes": 338343936,
+      "cuda_bank_bytes": 213909504
+    },
+    {
+      "category": "cashew",
+      "shot": 8,
+      "image": "cashew\\train\\good\\049.JPG",
+      "cpu_ms": 1014.1459999995277,
+      "cuda_ms": 48.66169999968406,
+      "cpu_search_gpu_allocated_bytes": 120422912,
+      "cuda_search_gpu_allocated_bytes": 337740288,
+      "cuda_bank_bytes": 213909504
+    },
+    {
+      "category": "cashew",
+      "shot": 8,
+      "image": "cashew\\train\\good\\051.JPG",
+      "cpu_ms": 1020.6118000005517,
+      "cuda_ms": 113.30929999985528,
+      "cpu_search_gpu_allocated_bytes": 120422912,
+      "cuda_search_gpu_allocated_bytes": 337941504,
+      "cuda_bank_bytes": 213909504
+    },
+    {
+      "category": "cashew",
+      "shot": 8,
+      "image": "cashew\\train\\good\\052.JPG",
+      "cpu_ms": 1021.6010000003735,
+      "cuda_ms": 115.69859999963228,
+      "cpu_search_gpu_allocated_bytes": 120422912,
+      "cuda_search_gpu_allocated_bytes": 337941504,
+      "cuda_bank_bytes": 213909504
+    },
+    {
+      "category": "cashew",
+      "shot": 8,
+      "image": "cashew\\train\\good\\053.JPG",
+      "cpu_ms": 1003.2681000002412,
+      "cuda_ms": 129.3988999996145,
+      "cpu_search_gpu_allocated_bytes": 120422912,
+      "cuda_search_gpu_allocated_bytes": 337472000,
+      "cuda_bank_bytes": 213909504
+    },
+    {
+      "category": "cashew",
+      "shot": 8,
+      "image": "cashew\\train\\good\\054.JPG",
+      "cpu_ms": 1115.7572000001892,
+      "cuda_ms": 124.21520000043529,
+      "cpu_search_gpu_allocated_bytes": 120422912,
+      "cuda_search_gpu_allocated_bytes": 338948608,
+      "cuda_bank_bytes": 213909504
+    },
+    {
+      "category": "cashew",
+      "shot": 8,
+      "image": "cashew\\train\\good\\055.JPG",
+      "cpu_ms": 1056.56960000033,
+      "cuda_ms": 153.6881000001813,
+      "cpu_search_gpu_allocated_bytes": 120422912,
+      "cuda_search_gpu_allocated_bytes": 339082752,
+      "cuda_bank_bytes": 213909504
+    },
+    {
+      "category": "cashew",
+      "shot": 8,
+      "image": "cashew\\train\\good\\056.JPG",
+      "cpu_ms": 1084.595299999819,
+      "cuda_ms": 129.45719999970606,
+      "cpu_search_gpu_allocated_bytes": 120422912,
+      "cuda_search_gpu_allocated_bytes": 338343936,
+      "cuda_bank_bytes": 213909504
+    },
+    {
+      "category": "cashew",
+      "shot": 8,
+      "image": "cashew\\train\\good\\057.JPG",
+      "cpu_ms": 1070.7250999994358,
+      "cuda_ms": 164.71029999956954,
+      "cpu_search_gpu_allocated_bytes": 120422912,
+      "cuda_search_gpu_allocated_bytes": 338948608,
+      "cuda_bank_bytes": 213909504
+    },
+    {
+      "category": "cashew",
+      "shot": 8,
+      "image": "cashew\\train\\good\\058.JPG",
+      "cpu_ms": 1032.66369999983,
+      "cuda_ms": 153.95380000063597,
+      "cpu_search_gpu_allocated_bytes": 120422912,
+      "cuda_search_gpu_allocated_bytes": 337740288,
+      "cuda_bank_bytes": 213909504
+    },
+    {
+      "category": "chewinggum",
+      "shot": 1,
+      "image": "chewinggum\\train\\good\\047.JPG",
+      "cpu_ms": 83.69350000066333,
+      "cuda_ms": 48.55050000060146,
+      "cpu_search_gpu_allocated_bytes": 122459136,
+      "cuda_search_gpu_allocated_bytes": 152343552,
+      "cuda_bank_bytes": 29884416
+    },
+    {
+      "category": "chewinggum",
+      "shot": 1,
+      "image": "chewinggum\\train\\good\\048.JPG",
+      "cpu_ms": 82.33459999974002,
+      "cuda_ms": 50.58100000042032,
+      "cpu_search_gpu_allocated_bytes": 122459136,
+      "cuda_search_gpu_allocated_bytes": 152343552,
+      "cuda_bank_bytes": 29884416
+    },
+    {
+      "category": "chewinggum",
+      "shot": 1,
+      "image": "chewinggum\\train\\good\\049.JPG",
+      "cpu_ms": 78.2509000000573,
+      "cuda_ms": 51.58709999977873,
+      "cpu_search_gpu_allocated_bytes": 122459136,
+      "cuda_search_gpu_allocated_bytes": 152343552,
+      "cuda_bank_bytes": 29884416
+    },
+    {
+      "category": "chewinggum",
+      "shot": 1,
+      "image": "chewinggum\\train\\good\\051.JPG",
+      "cpu_ms": 77.1468000002642,
+      "cuda_ms": 47.79969999981404,
+      "cpu_search_gpu_allocated_bytes": 122459136,
+      "cuda_search_gpu_allocated_bytes": 152343552,
+      "cuda_bank_bytes": 29884416
+    },
+    {
+      "category": "chewinggum",
+      "shot": 1,
+      "image": "chewinggum\\train\\good\\052.JPG",
+      "cpu_ms": 72.68409999960568,
+      "cuda_ms": 51.785100000415696,
+      "cpu_search_gpu_allocated_bytes": 122459136,
+      "cuda_search_gpu_allocated_bytes": 152343552,
+      "cuda_bank_bytes": 29884416
+    },
+    {
+      "category": "chewinggum",
+      "shot": 1,
+      "image": "chewinggum\\train\\good\\053.JPG",
+      "cpu_ms": 76.3345000004847,
+      "cuda_ms": 45.384399999420566,
+      "cpu_search_gpu_allocated_bytes": 122459136,
+      "cuda_search_gpu_allocated_bytes": 152343552,
+      "cuda_bank_bytes": 29884416
+    },
+    {
+      "category": "chewinggum",
+      "shot": 1,
+      "image": "chewinggum\\train\\good\\054.JPG",
+      "cpu_ms": 74.10609999988083,
+      "cuda_ms": 45.10550000031799,
+      "cpu_search_gpu_allocated_bytes": 122459136,
+      "cuda_search_gpu_allocated_bytes": 152343552,
+      "cuda_bank_bytes": 29884416
+    },
+    {
+      "category": "chewinggum",
+      "shot": 1,
+      "image": "chewinggum\\train\\good\\055.JPG",
+      "cpu_ms": 76.95580000017799,
+      "cuda_ms": 46.347799999239214,
+      "cpu_search_gpu_allocated_bytes": 122459136,
+      "cuda_search_gpu_allocated_bytes": 152343552,
+      "cuda_bank_bytes": 29884416
+    },
+    {
+      "category": "chewinggum",
+      "shot": 1,
+      "image": "chewinggum\\train\\good\\056.JPG",
+      "cpu_ms": 75.55289999982051,
+      "cuda_ms": 52.991699999438424,
+      "cpu_search_gpu_allocated_bytes": 122459136,
+      "cuda_search_gpu_allocated_bytes": 152343552,
+      "cuda_bank_bytes": 29884416
+    },
+    {
+      "category": "chewinggum",
+      "shot": 1,
+      "image": "chewinggum\\train\\good\\057.JPG",
+      "cpu_ms": 83.76270000007935,
+      "cuda_ms": 45.95140000037645,
+      "cpu_search_gpu_allocated_bytes": 122459136,
+      "cuda_search_gpu_allocated_bytes": 152343552,
+      "cuda_bank_bytes": 29884416
+    },
+    {
+      "category": "chewinggum",
+      "shot": 8,
+      "image": "chewinggum\\train\\good\\047.JPG",
+      "cpu_ms": 284.9985000002562,
+      "cuda_ms": 55.21050000061223,
+      "cpu_search_gpu_allocated_bytes": 122872832,
+      "cuda_search_gpu_allocated_bytes": 367112192,
+      "cuda_bank_bytes": 239075328
+    },
+    {
+      "category": "chewinggum",
+      "shot": 8,
+      "image": "chewinggum\\train\\good\\048.JPG",
+      "cpu_ms": 277.1309999998266,
+      "cuda_ms": 59.15640000057465,
+      "cpu_search_gpu_allocated_bytes": 122872832,
+      "cuda_search_gpu_allocated_bytes": 367045120,
+      "cuda_bank_bytes": 239075328
+    },
+    {
+      "category": "chewinggum",
+      "shot": 8,
+      "image": "chewinggum\\train\\good\\049.JPG",
+      "cpu_ms": 284.3014000000039,
+      "cuda_ms": 56.540700000368815,
+      "cpu_search_gpu_allocated_bytes": 122872832,
+      "cuda_search_gpu_allocated_bytes": 367849984,
+      "cuda_bank_bytes": 239075328
+    },
+    {
+      "category": "chewinggum",
+      "shot": 8,
+      "image": "chewinggum\\train\\good\\051.JPG",
+      "cpu_ms": 286.7513000001054,
+      "cuda_ms": 57.09419999948295,
+      "cpu_search_gpu_allocated_bytes": 122872832,
+      "cuda_search_gpu_allocated_bytes": 369931264,
+      "cuda_bank_bytes": 239075328
+    },
+    {
+      "category": "chewinggum",
+      "shot": 8,
+      "image": "chewinggum\\train\\good\\052.JPG",
+      "cpu_ms": 271.6325000001234,
+      "cuda_ms": 62.883700000384124,
+      "cpu_search_gpu_allocated_bytes": 122872832,
+      "cuda_search_gpu_allocated_bytes": 368656896,
+      "cuda_bank_bytes": 239075328
+    },
+    {
+      "category": "chewinggum",
+      "shot": 8,
+      "image": "chewinggum\\train\\good\\053.JPG",
+      "cpu_ms": 282.57570000005217,
+      "cuda_ms": 57.609299999967334,
+      "cpu_search_gpu_allocated_bytes": 122872832,
+      "cuda_search_gpu_allocated_bytes": 369461760,
+      "cuda_bank_bytes": 239075328
+    },
+    {
+      "category": "chewinggum",
+      "shot": 8,
+      "image": "chewinggum\\train\\good\\054.JPG",
+      "cpu_ms": 282.5416000005134,
+      "cuda_ms": 63.095399999838264,
+      "cpu_search_gpu_allocated_bytes": 122872832,
+      "cuda_search_gpu_allocated_bytes": 368992256,
+      "cuda_bank_bytes": 239075328
+    },
+    {
+      "category": "chewinggum",
+      "shot": 8,
+      "image": "chewinggum\\train\\good\\055.JPG",
+      "cpu_ms": 292.8814000006241,
+      "cuda_ms": 58.62989999968704,
+      "cpu_search_gpu_allocated_bytes": 122872832,
+      "cuda_search_gpu_allocated_bytes": 367581696,
+      "cuda_bank_bytes": 239075328
+    },
+    {
+      "category": "chewinggum",
+      "shot": 8,
+      "image": "chewinggum\\train\\good\\056.JPG",
+      "cpu_ms": 286.59830000015063,
+      "cuda_ms": 72.36339999963093,
+      "cpu_search_gpu_allocated_bytes": 122872832,
+      "cuda_search_gpu_allocated_bytes": 368925184,
+      "cuda_bank_bytes": 239075328
+    },
+    {
+      "category": "chewinggum",
+      "shot": 8,
+      "image": "chewinggum\\train\\good\\057.JPG",
+      "cpu_ms": 294.3409999998039,
+      "cuda_ms": 65.08740000026592,
+      "cpu_search_gpu_allocated_bytes": 122872832,
+      "cuda_search_gpu_allocated_bytes": 367648768,
+      "cuda_bank_bytes": 239075328
+    },
+    {
+      "category": "fryum",
+      "shot": 1,
+      "image": "fryum\\train\\good\\048.JPG",
+      "cpu_ms": 103.41030000017781,
+      "cuda_ms": 59.82419999963895,
+      "cpu_search_gpu_allocated_bytes": 129203712,
+      "cuda_search_gpu_allocated_bytes": 166952448,
+      "cuda_bank_bytes": 37748736
+    },
+    {
+      "category": "fryum",
+      "shot": 1,
+      "image": "fryum\\train\\good\\049.JPG",
+      "cpu_ms": 105.45129999991332,
+      "cuda_ms": 61.12799999937124,
+      "cpu_search_gpu_allocated_bytes": 129203712,
+      "cuda_search_gpu_allocated_bytes": 166952448,
+      "cuda_bank_bytes": 37748736
+    },
+    {
+      "category": "fryum",
+      "shot": 1,
+      "image": "fryum\\train\\good\\051.JPG",
+      "cpu_ms": 94.90090000053897,
+      "cuda_ms": 58.76429999989341,
+      "cpu_search_gpu_allocated_bytes": 129203712,
+      "cuda_search_gpu_allocated_bytes": 166952448,
+      "cuda_bank_bytes": 37748736
+    },
+    {
+      "category": "fryum",
+      "shot": 1,
+      "image": "fryum\\train\\good\\052.JPG",
+      "cpu_ms": 92.60569999969448,
+      "cuda_ms": 58.86069999996835,
+      "cpu_search_gpu_allocated_bytes": 129203712,
+      "cuda_search_gpu_allocated_bytes": 166952448,
+      "cuda_bank_bytes": 37748736
+    },
+    {
+      "category": "fryum",
+      "shot": 1,
+      "image": "fryum\\train\\good\\053.JPG",
+      "cpu_ms": 99.71589999986463,
+      "cuda_ms": 59.39380000017991,
+      "cpu_search_gpu_allocated_bytes": 129203712,
+      "cuda_search_gpu_allocated_bytes": 166952448,
+      "cuda_bank_bytes": 37748736
+    },
+    {
+      "category": "fryum",
+      "shot": 1,
+      "image": "fryum\\train\\good\\054.JPG",
+      "cpu_ms": 102.2315999998682,
+      "cuda_ms": 58.84700000024168,
+      "cpu_search_gpu_allocated_bytes": 129203712,
+      "cuda_search_gpu_allocated_bytes": 166952448,
+      "cuda_bank_bytes": 37748736
+    },
+    {
+      "category": "fryum",
+      "shot": 1,
+      "image": "fryum\\train\\good\\055.JPG",
+      "cpu_ms": 98.06620000017574,
+      "cuda_ms": 61.049699999784934,
+      "cpu_search_gpu_allocated_bytes": 129203712,
+      "cuda_search_gpu_allocated_bytes": 166952448,
+      "cuda_bank_bytes": 37748736
+    },
+    {
+      "category": "fryum",
+      "shot": 1,
+      "image": "fryum\\train\\good\\056.JPG",
+      "cpu_ms": 105.54689999935363,
+      "cuda_ms": 62.63680000029126,
+      "cpu_search_gpu_allocated_bytes": 129203712,
+      "cuda_search_gpu_allocated_bytes": 166952448,
+      "cuda_bank_bytes": 37748736
+    },
+    {
+      "category": "fryum",
+      "shot": 1,
+      "image": "fryum\\train\\good\\057.JPG",
+      "cpu_ms": 97.71550000004936,
+      "cuda_ms": 58.9231000003565,
+      "cpu_search_gpu_allocated_bytes": 129203712,
+      "cuda_search_gpu_allocated_bytes": 166952448,
+      "cuda_bank_bytes": 37748736
+    },
+    {
+      "category": "fryum",
+      "shot": 1,
+      "image": "fryum\\train\\good\\058.JPG",
+      "cpu_ms": 91.8483000004926,
+      "cuda_ms": 62.40990000060265,
+      "cpu_search_gpu_allocated_bytes": 129203712,
+      "cuda_search_gpu_allocated_bytes": 166952448,
+      "cuda_bank_bytes": 37748736
+    },
+    {
+      "category": "fryum",
+      "shot": 8,
+      "image": "fryum\\train\\good\\048.JPG",
+      "cpu_ms": 344.0864000003785,
+      "cuda_ms": 63.75980000029813,
+      "cpu_search_gpu_allocated_bytes": 129203712,
+      "cuda_search_gpu_allocated_bytes": 433441280,
+      "cuda_bank_bytes": 301989888
+    },
+    {
+      "category": "fryum",
+      "shot": 8,
+      "image": "fryum\\train\\good\\049.JPG",
+      "cpu_ms": 361.9496999999683,
+      "cuda_ms": 68.72040000052948,
+      "cpu_search_gpu_allocated_bytes": 129203712,
+      "cuda_search_gpu_allocated_bytes": 434246144,
+      "cuda_bank_bytes": 301989888
+    },
+    {
+      "category": "fryum",
+      "shot": 8,
+      "image": "fryum\\train\\good\\051.JPG",
+      "cpu_ms": 336.84620000076393,
+      "cuda_ms": 63.16640000022744,
+      "cpu_search_gpu_allocated_bytes": 129203712,
+      "cuda_search_gpu_allocated_bytes": 433240064,
+      "cuda_bank_bytes": 301989888
+    },
+    {
+      "category": "fryum",
+      "shot": 8,
+      "image": "fryum\\train\\good\\052.JPG",
+      "cpu_ms": 337.834599999951,
+      "cuda_ms": 70.19419999960519,
+      "cpu_search_gpu_allocated_bytes": 129203712,
+      "cuda_search_gpu_allocated_bytes": 433105920,
+      "cuda_bank_bytes": 301989888
+    },
+    {
+      "category": "fryum",
+      "shot": 8,
+      "image": "fryum\\train\\good\\053.JPG",
+      "cpu_ms": 365.16540000047826,
+      "cuda_ms": 64.99480000002222,
+      "cpu_search_gpu_allocated_bytes": 129203712,
+      "cuda_search_gpu_allocated_bytes": 434514432,
+      "cuda_bank_bytes": 301989888
+    },
+    {
+      "category": "fryum",
+      "shot": 8,
+      "image": "fryum\\train\\good\\054.JPG",
+      "cpu_ms": 336.12710000033985,
+      "cuda_ms": 61.39530000018567,
+      "cpu_search_gpu_allocated_bytes": 129203712,
+      "cuda_search_gpu_allocated_bytes": 432701440,
+      "cuda_bank_bytes": 301989888
+    },
+    {
+      "category": "fryum",
+      "shot": 8,
+      "image": "fryum\\train\\good\\055.JPG",
+      "cpu_ms": 336.08249999997497,
+      "cuda_ms": 62.49569999999949,
+      "cpu_search_gpu_allocated_bytes": 129203712,
+      "cuda_search_gpu_allocated_bytes": 431963648,
+      "cuda_bank_bytes": 301989888
+    },
+    {
+      "category": "fryum",
+      "shot": 8,
+      "image": "fryum\\train\\good\\056.JPG",
+      "cpu_ms": 342.9948000002696,
+      "cuda_ms": 65.59259999994538,
+      "cpu_search_gpu_allocated_bytes": 129203712,
+      "cuda_search_gpu_allocated_bytes": 432567296,
+      "cuda_bank_bytes": 301989888
+    },
+    {
+      "category": "fryum",
+      "shot": 8,
+      "image": "fryum\\train\\good\\057.JPG",
+      "cpu_ms": 351.4281999996456,
+      "cuda_ms": 78.5225999998147,
+      "cpu_search_gpu_allocated_bytes": 129203712,
+      "cuda_search_gpu_allocated_bytes": 434246144,
+      "cuda_bank_bytes": 301989888
+    },
+    {
+      "category": "fryum",
+      "shot": 8,
+      "image": "fryum\\train\\good\\058.JPG",
+      "cpu_ms": 336.2163000001601,
+      "cuda_ms": 80.29139999962354,
+      "cpu_search_gpu_allocated_bytes": 129203712,
+      "cuda_search_gpu_allocated_bytes": 432835584,
+      "cuda_bank_bytes": 301989888
+    },
+    {
+      "category": "pipe_fryum",
+      "shot": 1,
+      "image": "pipe_fryum\\train\\good\\048.JPG",
+      "cpu_ms": 79.15630000024976,
+      "cuda_ms": 53.11000000074273,
+      "cpu_search_gpu_allocated_bytes": 121714176,
+      "cuda_search_gpu_allocated_bytes": 150025728,
+      "cuda_bank_bytes": 28311552
+    },
+    {
+      "category": "pipe_fryum",
+      "shot": 1,
+      "image": "pipe_fryum\\train\\good\\049.JPG",
+      "cpu_ms": 75.62060000054771,
+      "cuda_ms": 51.1424000005718,
+      "cpu_search_gpu_allocated_bytes": 121714176,
+      "cuda_search_gpu_allocated_bytes": 150025728,
+      "cuda_bank_bytes": 28311552
+    },
+    {
+      "category": "pipe_fryum",
+      "shot": 1,
+      "image": "pipe_fryum\\train\\good\\051.JPG",
+      "cpu_ms": 82.8243999994811,
+      "cuda_ms": 49.532600000020466,
+      "cpu_search_gpu_allocated_bytes": 121714176,
+      "cuda_search_gpu_allocated_bytes": 150025728,
+      "cuda_bank_bytes": 28311552
+    },
+    {
+      "category": "pipe_fryum",
+      "shot": 1,
+      "image": "pipe_fryum\\train\\good\\052.JPG",
+      "cpu_ms": 109.28650000005291,
+      "cuda_ms": 50.834600000598584,
+      "cpu_search_gpu_allocated_bytes": 121714176,
+      "cuda_search_gpu_allocated_bytes": 150025728,
+      "cuda_bank_bytes": 28311552
+    },
+    {
+      "category": "pipe_fryum",
+      "shot": 1,
+      "image": "pipe_fryum\\train\\good\\053.JPG",
+      "cpu_ms": 80.32049999928859,
+      "cuda_ms": 46.88650000025518,
+      "cpu_search_gpu_allocated_bytes": 121714176,
+      "cuda_search_gpu_allocated_bytes": 150025728,
+      "cuda_bank_bytes": 28311552
+    },
+    {
+      "category": "pipe_fryum",
+      "shot": 1,
+      "image": "pipe_fryum\\train\\good\\054.JPG",
+      "cpu_ms": 76.87929999974585,
+      "cuda_ms": 47.1068999995623,
+      "cpu_search_gpu_allocated_bytes": 121714176,
+      "cuda_search_gpu_allocated_bytes": 150025728,
+      "cuda_bank_bytes": 28311552
+    },
+    {
+      "category": "pipe_fryum",
+      "shot": 1,
+      "image": "pipe_fryum\\train\\good\\055.JPG",
+      "cpu_ms": 73.86790000055043,
+      "cuda_ms": 47.08380000010948,
+      "cpu_search_gpu_allocated_bytes": 121714176,
+      "cuda_search_gpu_allocated_bytes": 150025728,
+      "cuda_bank_bytes": 28311552
+    },
+    {
+      "category": "pipe_fryum",
+      "shot": 1,
+      "image": "pipe_fryum\\train\\good\\056.JPG",
+      "cpu_ms": 78.20160000028409,
+      "cuda_ms": 49.305599999570404,
+      "cpu_search_gpu_allocated_bytes": 121714176,
+      "cuda_search_gpu_allocated_bytes": 150025728,
+      "cuda_bank_bytes": 28311552
+    },
+    {
+      "category": "pipe_fryum",
+      "shot": 1,
+      "image": "pipe_fryum\\train\\good\\057.JPG",
+      "cpu_ms": 75.2533000004405,
+      "cuda_ms": 47.24660000010772,
+      "cpu_search_gpu_allocated_bytes": 121714176,
+      "cuda_search_gpu_allocated_bytes": 150025728,
+      "cuda_bank_bytes": 28311552
+    },
+    {
+      "category": "pipe_fryum",
+      "shot": 1,
+      "image": "pipe_fryum\\train\\good\\058.JPG",
+      "cpu_ms": 70.68389999949432,
+      "cuda_ms": 47.21400000016729,
+      "cpu_search_gpu_allocated_bytes": 121714176,
+      "cuda_search_gpu_allocated_bytes": 150025728,
+      "cuda_bank_bytes": 28311552
+    },
+    {
+      "category": "pipe_fryum",
+      "shot": 8,
+      "image": "pipe_fryum\\train\\good\\048.JPG",
+      "cpu_ms": 287.4719000001278,
+      "cuda_ms": 61.19100000069011,
+      "cpu_search_gpu_allocated_bytes": 121219584,
+      "cuda_search_gpu_allocated_bytes": 358795264,
+      "cuda_bank_bytes": 226492416
+    },
+    {
+      "category": "pipe_fryum",
+      "shot": 8,
+      "image": "pipe_fryum\\train\\good\\049.JPG",
+      "cpu_ms": 280.77519999988,
+      "cuda_ms": 63.15180000001419,
+      "cpu_search_gpu_allocated_bytes": 121219584,
+      "cuda_search_gpu_allocated_bytes": 358623744,
+      "cuda_bank_bytes": 226492416
+    },
+    {
+      "category": "pipe_fryum",
+      "shot": 8,
+      "image": "pipe_fryum\\train\\good\\051.JPG",
+      "cpu_ms": 277.6590000003125,
+      "cuda_ms": 57.10689999978058,
+      "cpu_search_gpu_allocated_bytes": 121219584,
+      "cuda_search_gpu_allocated_bytes": 355928064,
+      "cuda_bank_bytes": 226492416
+    },
+    {
+      "category": "pipe_fryum",
+      "shot": 8,
+      "image": "pipe_fryum\\train\\good\\052.JPG",
+      "cpu_ms": 1172.1637999999075,
+      "cuda_ms": 59.17960000078892,
+      "cpu_search_gpu_allocated_bytes": 121219584,
+      "cuda_search_gpu_allocated_bytes": 351365120,
+      "cuda_bank_bytes": 226492416
+    },
+    {
+      "category": "pipe_fryum",
+      "shot": 8,
+      "image": "pipe_fryum\\train\\good\\053.JPG",
+      "cpu_ms": 325.02670000030776,
+      "cuda_ms": 112.8696999994645,
+      "cpu_search_gpu_allocated_bytes": 121219584,
+      "cuda_search_gpu_allocated_bytes": 356665856,
+      "cuda_bank_bytes": 226492416
+    },
+    {
+      "category": "pipe_fryum",
+      "shot": 8,
+      "image": "pipe_fryum\\train\\good\\054.JPG",
+      "cpu_ms": 345.2711999998428,
+      "cuda_ms": 115.89790000016365,
+      "cpu_search_gpu_allocated_bytes": 121219584,
+      "cuda_search_gpu_allocated_bytes": 360691200,
+      "cuda_bank_bytes": 226492416
+    },
+    {
+      "category": "pipe_fryum",
+      "shot": 8,
+      "image": "pipe_fryum\\train\\good\\055.JPG",
+      "cpu_ms": 265.3764000006049,
+      "cuda_ms": 53.13130000013189,
+      "cpu_search_gpu_allocated_bytes": 121219584,
+      "cuda_search_gpu_allocated_bytes": 354584576,
+      "cuda_bank_bytes": 226492416
+    },
+    {
+      "category": "pipe_fryum",
+      "shot": 8,
+      "image": "pipe_fryum\\train\\good\\056.JPG",
+      "cpu_ms": 275.0151999998707,
+      "cuda_ms": 53.058899999996356,
+      "cpu_search_gpu_allocated_bytes": 121219584,
+      "cuda_search_gpu_allocated_bytes": 358589440,
+      "cuda_bank_bytes": 226492416
+    },
+    {
+      "category": "pipe_fryum",
+      "shot": 8,
+      "image": "pipe_fryum\\train\\good\\057.JPG",
+      "cpu_ms": 302.46679999982007,
+      "cuda_ms": 58.47089999952004,
+      "cpu_search_gpu_allocated_bytes": 121219584,
+      "cuda_search_gpu_allocated_bytes": 359447040,
+      "cuda_bank_bytes": 226492416
+    },
+    {
+      "category": "pipe_fryum",
+      "shot": 8,
+      "image": "pipe_fryum\\train\\good\\058.JPG",
+      "cpu_ms": 271.44979999957286,
+      "cuda_ms": 55.9532000006584,
+      "cpu_search_gpu_allocated_bytes": 121219584,
+      "cuda_search_gpu_allocated_bytes": 354115072,
+      "cuda_bank_bytes": 226492416
+    }
+  ],
+  "mean_ms": {
+    "1": {
+      "cpu": 96.72457999996975,
+      "cuda": 66.31693166671842
+    },
+    "8": {
+      "cpu": 492.1583349999916,
+      "cuda": 76.09436833336076
+    }
+  }
+}

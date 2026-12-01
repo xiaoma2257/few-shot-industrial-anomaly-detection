@@ -1,0 +1,77 @@
+{
+  "cuda_parity": {
+    "settings": 72,
+    "test_predictions": 11520,
+    "changed_decisions_using_cpu_threshold": 0,
+    "max_score_error": 2.031976526484236e-07,
+    "max_raw_patch_error": 9.5367431640625e-07,
+    "max_calibrated_threshold_error": 1.6106800598825188e-07,
+    "max_absolute_image_auroc_delta": 0.0
+  },
+  "latency": {
+    "1": {
+      "cpu_mean_ms": 96.72457999996975,
+      "cuda_mean_ms": 66.31693166671842,
+      "cpu_median_ms": 92.22700000009354,
+      "cuda_median_ms": 50.800949999938894,
+      "ratio_of_average_latency": 1.4585201330795527,
+      "peak_gpu_allocated_cpu_search_mib": 123.21826171875,
+      "peak_gpu_allocated_cuda_search_mib": 174.98291015625
+    },
+    "8": {
+      "cpu_mean_ms": 492.1583349999916,
+      "cuda_mean_ms": 76.09436833336076,
+      "cpu_median_ms": 336.531250000462,
+      "cuda_median_ms": 63.159100000120816,
+      "ratio_of_average_latency": 6.467736650942445,
+      "peak_gpu_allocated_cpu_search_mib": 123.21826171875,
+      "peak_gpu_allocated_cuda_search_mib": 439.42041015625
+    }
+  },
+  "latency_scope": "Decode through final score and heatmap, weights loaded and indexes resident",
+  "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "memory_scope": "Peak PyTorch allocations. CPU-search estimate subtracts unused resident CUDA bank to reflect the paired timing process.",
+  "paired_small_defect_decisions": [
+    {
+      "shot": 1,
+      "group": "area_le_0.1pct",
+      "n": 585,
+      "both_correct": 371,
+      "both_wrong": 159,
+      "corrected": 27,
+      "regressed": 28
+    },
+    {
+      "shot": 2,
+      "group": "area_le_0.1pct",
+      "n": 585,
+      "both_correct": 396,
+      "both_wrong": 136,
+      "corrected": 22,
+      "regressed": 31
+    },
+    {
+      "shot": 4,
+      "group": "area_le_0.1pct",
+      "n": 585,
+      "both_correct": 427,
+      "both_wrong": 121,
+      "corrected": 24,
+      "regressed": 13
+    },
+    {
+      "shot": 8,
+      "group": "area_le_0.1pct",
+      "n": 585,
+      "both_correct": 452,
+      "both_wrong": 100,
+      "corrected": 19,
+      "regressed": 14
+    }
+  ],
+  "remaining": [
+    "Author identity and public repository URL were deferred by the user.",
+    "Final Canvas deadline remains unconfirmed.",
+    "The five original microdefect examples are still missed at the stored threshold."
+  ]
+}

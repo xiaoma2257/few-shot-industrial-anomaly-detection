@@ -1,0 +1,90 @@
+diff --git a/src/detection.py b/src/detection.py
+index bf2f227..9ff437e 100644
+--- a/src/detection.py
++++ b/src/detection.py
+@@ -11,6 +11,9 @@ import torch
+ from src.utils import augment_image, dists2map, plot_ref_images, list_images
+ from src.post_eval import mean_top1p
+ 
++def _read_rgb(path):
++    return cv2.cvtColor(cv2.imdecode(np.fromfile(path, dtype=np.uint8), cv2.IMREAD_COLOR), cv2.COLOR_BGR2RGB)
++
+ def run_anomaly_detection(
+         model,
+         object_name,
+@@ -68,12 +71,20 @@ def run_anomaly_detection(
+     vis_background = []
+ 
+     img_ref_folder = f"{data_root}/{object_name}/train/good/"
++    # COURSE: exclude calibration (sorted first 20) before reference selection.
++    reference_pool = list_images(img_ref_folder)[20:] if object_name in {"candle", "capsules", "cashew", "chewinggum", "fryum", "pipe_fryum"} else list_images(img_ref_folder)
+     if n_ref_samples == -1:
+         # full-shot setting
+-        img_ref_samples = list_images(img_ref_folder)
++        img_ref_samples = reference_pool
+     else:
+         # few-shot setting, pick samples in deterministic fashion according to seed
+-        img_ref_samples = list_images(img_ref_folder)[seed*n_ref_samples:(seed + 1)*n_ref_samples]
++        img_ref_samples = reference_pool[seed*n_ref_samples:(seed + 1)*n_ref_samples]
++
++    import json
++    manifest_dir = os.path.join(data_root, object_name, "_reference_manifests")
++    os.makedirs(manifest_dir, exist_ok=True)
++    with open(os.path.join(manifest_dir, f"{object_name}_{n_ref_samples}shot_seed{seed}.json"), "w") as f:
++        json.dump({"references": img_ref_samples, "calibration": list_images(img_ref_folder)[:20]}, f, indent=2)
+ 
+     if len(img_ref_samples) == 0:
+         raise ValueError(f"No reference samples left for {object_name} (seed {seed}, {n_ref_samples}-shot) in {img_ref_folder}!")
+@@ -86,7 +97,7 @@ def run_anomaly_detection(
+         for img_ref_n in tqdm(img_ref_samples, desc="Building memory bank", leave=False):
+             # load reference image...
+             img_ref = f"{img_ref_folder}{img_ref_n}"
+-            image_ref = cv2.cvtColor(cv2.imread(img_ref, cv2.IMREAD_COLOR), cv2.COLOR_BGR2RGB)
++            image_ref = _read_rgb(img_ref)
+ 
+             # augment reference image (if applicable)...
+             if rotation:
+@@ -147,7 +158,7 @@ def run_anomaly_detection(
+                 image_test_path = f"{data_dir}/{img_test_nr}"
+ 
+                 # Extract test features
+-                image_test = cv2.cvtColor(cv2.imread(image_test_path, cv2.IMREAD_COLOR), cv2.COLOR_BGR2RGB)
++                image_test = _read_rgb(image_test_path)
+                 image_tensor2, grid_size2 = model.prepare_image(image_test)
+                 features2 = model.extract_features(image_tensor2)
+ 
+diff --git a/src/post_eval.py b/src/post_eval.py
+index 7887b6c..d668d18 100644
+--- a/src/post_eval.py
++++ b/src/post_eval.py
+@@ -165,7 +165,8 @@ def read_tiff(file_path_no_ext, exts=('.tif', '.tiff', '.TIF', '.TIFF')):
+         assert not file_path_no_ext.endswith(ext)
+         file_path = file_path_no_ext + ext
+         if os.path.exists(file_path):
+-            file_paths.append(file_path)
++            if os.path.normcase(file_path) not in {os.path.normcase(v) for v in file_paths}:
++                file_paths.append(file_path)
+ 
+     if len(file_paths) == 0:
+         raise FileNotFoundError('Could not find a file with a TIFF extension'
+diff --git a/src/utils.py b/src/utils.py
+index 749d4fb..83035bc 100644
+--- a/src/utils.py
++++ b/src/utils.py
+@@ -170,7 +170,7 @@ def get_dataset_info(dataset, preprocess, data_path=None):
+             masking_default = {o: False for o in objects}
+ 
+     elif dataset == "VisA":
+-        objects = ["candle", "capsules", "cashew", "chewinggum", "fryum", "macaroni1", "macaroni2", "pcb1", "pcb2", "pcb3", "pcb4", "pipe_fryum"]
++        objects = ["candle", "capsules", "cashew", "chewinggum", "fryum", "pipe_fryum"]
+         object_anomalies = {"candle": ["bad"],
+                             "capsules": ["bad"],
+                             "cashew": ["bad"],
+@@ -233,4 +233,6 @@ def get_dataset_info(dataset, preprocess, data_path=None):
+         masking_default = {o: True for o in objects}
+         rotation_default = {o: True for o in objects}
+ 
++    # COURSE: matching dictionaries for the requested category subset.
++    object_anomalies = {o: object_anomalies[o] for o in objects}
+     return objects, object_anomalies, masking_default, rotation_default
+\ No newline at end of file

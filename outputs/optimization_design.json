@@ -1,0 +1,14 @@
+{
+  "status": "design fixed before evaluating improved test predictions",
+  "motivation": "Observed tiny-point and thin-line false negatives in the completed stage-1 analysis",
+  "backbone": "frozen dinov2_vits14",
+  "resolution": 448,
+  "layers_zero_based": [8, 11],
+  "main_improvement": "equal-weight fusion of independent normalized cosine nearest-neighbor patch distances from blocks 8 and 11",
+  "earlier_layer_weight": 0.5,
+  "ablation": "block 8 only; same final-block foreground mask",
+  "fixed_controls": ["same references", "same reference rotations", "same geometry", "same last-block PCA mask", "same top-1-percent image aggregation", "same evaluation", "same first-20 normal calibration policy"],
+  "parameter_selection": "No weight or layer search on test labels. This initial fixed hypothesis may fail; report all outcomes without changing the selected method after seeing test scores.",
+  "initial_scope": "six categories, 1-shot, seeds 0/1/2; then extend shots as resources allow",
+  "timing": "cached scoring times are not end-to-end inference times; benchmark uncached feature extraction separately"
+}

@@ -1,0 +1,7 @@
+{
+  "method": "Fixed equal average of the two raw image scores at 448 and 672. No learned weights or score normalization.",
+  "controls": "Both official AnomalyDINO and two-block fusion; 960 test images, 1 shot, seeds 0 through 2, identical references to the resolution experiment.",
+  "threshold": "95th percentile of the 20 paired normal calibration scores after averaging, per category and seed.",
+  "metrics": "Category-macro image AUROC, normal-image false-positive rate, tiny-defect miss rate, and tiny-defect recall at an empirical 5% normal-image false-positive budget. Report all controls, three-seed variation and the five fixed cases.",
+  "scope": "Retrospective sensitivity check on the already inspected benchmark. Empirical budget thresholds are diagnostic only. Two existing heatmaps are retained at their respective scales; there is no combined localization claim."
+}

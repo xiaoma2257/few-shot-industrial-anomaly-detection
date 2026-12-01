@@ -1,0 +1,5 @@
+{
+  "test": "Average the 448 and 672 continuous heatmaps with equal weight after both have been projected and smoothed on the identical shared crop. Both raw scales and all two-method controls are retained.",
+  "scope": "960 VisA images, six categories, one shot, three fixed seeds. Evaluate full pixel AUROC and a restricted metric using 195 tiny-defect images plus 360 zero-mask normal images. Macro-average categories within each seed.",
+  "interpretation": "Retrospective localization diagnostic. No learned weights, per-image normalization, threshold or change to the primary method."
+}

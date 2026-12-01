@@ -1,0 +1,50 @@
+{
+  "replay": "Isolated entry point with source and cached pretrained weights; no dataset folders, feature banks or evaluation results in the isolated project",
+  "duplicate_guard": "Verified rejection of a reference used as query",
+  "checks": [
+    {
+      "backend": "cpu",
+      "image": "good/006.JPG",
+      "decision": "OK",
+      "score": 0.1664742574095726,
+      "threshold": 0.21386615946888923,
+      "score_abs_error": 0.0,
+      "threshold_abs_error": 0.0,
+      "map_abs_error": 0.0,
+      "calibration_max_abs_error": 0.0
+    },
+    {
+      "backend": "cpu",
+      "image": "bad/000.JPG",
+      "decision": "NG",
+      "score": 0.22453880906105042,
+      "threshold": 0.21386615946888923,
+      "score_abs_error": 0.0,
+      "threshold_abs_error": 0.0,
+      "map_abs_error": 0.0,
+      "calibration_max_abs_error": 0.0
+    },
+    {
+      "backend": "cuda",
+      "image": "good/006.JPG",
+      "decision": "OK",
+      "score": 0.16647425293922424,
+      "threshold": 0.21386613741517066,
+      "score_abs_error": 4.470348369256527e-09,
+      "threshold_abs_error": 2.205371857355587e-08,
+      "map_abs_error": 1.8686123254285647e-07,
+      "calibration_max_abs_error": 5.364418029230045e-08
+    },
+    {
+      "backend": "cuda",
+      "image": "bad/000.JPG",
+      "decision": "NG",
+      "score": 0.22453893721103668,
+      "threshold": 0.21386613741517066,
+      "score_abs_error": 1.2814998626153873e-07,
+      "threshold_abs_error": 2.205371857355587e-08,
+      "map_abs_error": 2.999994996449873e-07,
+      "calibration_max_abs_error": 5.364418029230045e-08
+    }
+  ]
+}

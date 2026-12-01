@@ -1,0 +1,7 @@
+{
+  "hypothesis": "A fixed 2-by-2 contiguous mean may suppress isolated peaks while preserving nearby anomalous patches.",
+  "conditions": ["original top 1 percent mean", "single-patch maximum", "maximum mean over all valid 2-by-2 windows"],
+  "scope": "Frozen two-block fusion, 448, six VisA classes, 960 test images, one shot, seeds 0/1/2. Same references, same masks, same patch maps. Threshold each score separately using the same 20 normal training images at the 95th percentile.",
+  "outcomes": "Image AUROC, calibrated normal-image false positives and tiny-defect false negatives, and retrospective tiny recall at the empirical 5 percent false-positive budget. Include five fixed hard cases.",
+  "interpretation": "No tuning on test data. This analysis reuses an inspected benchmark. The intervention changes only image-level pooling; heatmap and pixel AUROC are independent of this change."
+}

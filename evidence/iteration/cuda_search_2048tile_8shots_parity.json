@@ -1,0 +1,200 @@
+[
+  {
+    "category": "candle",
+    "shot": 8,
+    "seed": 0,
+    "images": 200,
+    "max_score_error": 1.0024417529397311e-07,
+    "max_patch_error": 5.066394805908203e-07,
+    "calibrated_threshold_error": 1.1785463854829814e-08,
+    "changed_decisions": 0,
+    "image_auroc_delta": 0.0
+  },
+  {
+    "category": "capsules",
+    "shot": 8,
+    "seed": 0,
+    "images": 160,
+    "max_score_error": 1.152356465528026e-07,
+    "max_patch_error": 9.238719940185547e-07,
+    "calibrated_threshold_error": 2.274910609889602e-08,
+    "changed_decisions": 0,
+    "image_auroc_delta": 0.0
+  },
+  {
+    "category": "cashew",
+    "shot": 8,
+    "seed": 0,
+    "images": 150,
+    "max_score_error": 1.4603137971080926e-07,
+    "max_patch_error": 5.364418029785156e-07,
+    "calibrated_threshold_error": 1.8626451769865326e-09,
+    "changed_decisions": 0,
+    "image_auroc_delta": 0.0
+  },
+  {
+    "category": "chewinggum",
+    "shot": 8,
+    "seed": 0,
+    "images": 150,
+    "max_score_error": 1.4652808508208714e-07,
+    "max_patch_error": 8.046627044677734e-07,
+    "calibrated_threshold_error": 1.2541810673338816e-08,
+    "changed_decisions": 0,
+    "image_auroc_delta": 0.0
+  },
+  {
+    "category": "fryum",
+    "shot": 8,
+    "seed": 0,
+    "images": 150,
+    "max_score_error": 1.7086664835797016e-07,
+    "max_patch_error": 8.046627044677734e-07,
+    "calibrated_threshold_error": 1.2516975400611585e-08,
+    "changed_decisions": 0,
+    "image_auroc_delta": 0.0
+  },
+  {
+    "category": "pipe_fryum",
+    "shot": 8,
+    "seed": 0,
+    "images": 150,
+    "max_score_error": 1.408837058125556e-07,
+    "max_patch_error": 8.344650268554688e-07,
+    "calibrated_threshold_error": 5.1476738649469667e-08,
+    "changed_decisions": 0,
+    "image_auroc_delta": 0.0
+  },
+  {
+    "category": "candle",
+    "shot": 8,
+    "seed": 1,
+    "images": 200,
+    "max_score_error": 9.753487326125132e-08,
+    "max_patch_error": 5.662441253662109e-07,
+    "calibrated_threshold_error": 5.215406415071122e-08,
+    "changed_decisions": 0,
+    "image_auroc_delta": 0.0
+  },
+  {
+    "category": "capsules",
+    "shot": 8,
+    "seed": 1,
+    "images": 160,
+    "max_score_error": 1.1126200358257954e-07,
+    "max_patch_error": 8.344650268554688e-07,
+    "calibrated_threshold_error": 4.907449088764615e-08,
+    "changed_decisions": 0,
+    "image_auroc_delta": 0.0
+  },
+  {
+    "category": "cashew",
+    "shot": 8,
+    "seed": 1,
+    "images": 150,
+    "max_score_error": 9.238719939075324e-08,
+    "max_patch_error": 6.556510925292969e-07,
+    "calibrated_threshold_error": 1.3746321220198254e-08,
+    "changed_decisions": 0,
+    "image_auroc_delta": 0.0
+  },
+  {
+    "category": "chewinggum",
+    "shot": 8,
+    "seed": 1,
+    "images": 150,
+    "max_score_error": 1.341104507446289e-07,
+    "max_patch_error": 8.940696716308594e-07,
+    "calibrated_threshold_error": 4.271666206867586e-08,
+    "changed_decisions": 0,
+    "image_auroc_delta": 0.0
+  },
+  {
+    "category": "fryum",
+    "shot": 8,
+    "seed": 1,
+    "images": 150,
+    "max_score_error": 1.3113021850308382e-07,
+    "max_patch_error": 7.450580596923828e-07,
+    "calibrated_threshold_error": 1.3013680785767257e-08,
+    "changed_decisions": 0,
+    "image_auroc_delta": 0.0
+  },
+  {
+    "category": "pipe_fryum",
+    "shot": 8,
+    "seed": 1,
+    "images": 150,
+    "max_score_error": 1.4359300787303297e-07,
+    "max_patch_error": 7.748603820800781e-07,
+    "calibrated_threshold_error": 4.632906480672716e-08,
+    "changed_decisions": 0,
+    "image_auroc_delta": 0.0
+  },
+  {
+    "category": "candle",
+    "shot": 8,
+    "seed": 2,
+    "images": 200,
+    "max_score_error": 9.482557122852953e-08,
+    "max_patch_error": 6.258487701416016e-07,
+    "calibrated_threshold_error": 1.7881393449270533e-08,
+    "changed_decisions": 0,
+    "image_auroc_delta": 0.0
+  },
+  {
+    "category": "capsules",
+    "shot": 8,
+    "seed": 2,
+    "images": 160,
+    "max_score_error": 1.2715657549122739e-07,
+    "max_patch_error": 8.642673492431641e-07,
+    "calibrated_threshold_error": 8.642673493541864e-09,
+    "changed_decisions": 0,
+    "image_auroc_delta": 0.0
+  },
+  {
+    "category": "cashew",
+    "shot": 8,
+    "seed": 2,
+    "images": 150,
+    "max_score_error": 1.0132789607375514e-07,
+    "max_patch_error": 5.960464477539062e-07,
+    "calibrated_threshold_error": 1.8849968891343494e-08,
+    "changed_decisions": 0,
+    "image_auroc_delta": 0.0
+  },
+  {
+    "category": "chewinggum",
+    "shot": 8,
+    "seed": 2,
+    "images": 150,
+    "max_score_error": 1.564621925354004e-07,
+    "max_patch_error": 7.450580596923828e-07,
+    "calibrated_threshold_error": 3.576278687078549e-08,
+    "changed_decisions": 0,
+    "image_auroc_delta": 0.0
+  },
+  {
+    "category": "fryum",
+    "shot": 8,
+    "seed": 2,
+    "images": 150,
+    "max_score_error": 1.0728836061235647e-07,
+    "max_patch_error": 8.344650268554688e-07,
+    "calibrated_threshold_error": 1.0927518195869013e-09,
+    "changed_decisions": 0,
+    "image_auroc_delta": 0.0
+  },
+  {
+    "category": "pipe_fryum",
+    "shot": 8,
+    "seed": 2,
+    "images": 150,
+    "max_score_error": 1.1379068545758209e-07,
+    "max_patch_error": 8.046627044677734e-07,
+    "calibrated_threshold_error": 1.4765696082497115e-08,
+    "changed_decisions": 0,
+    "image_auroc_delta": 0.0
+  }
+]

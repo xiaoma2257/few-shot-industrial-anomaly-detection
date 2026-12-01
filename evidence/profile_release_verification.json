@@ -1,0 +1,32 @@
+{
+  "scope": "Isolated extraction of v5 package, using the existing Windows Python/CUDA environment, clean patched upstream source and verified pretrained checkpoint",
+  "timing": {
+    "replay_seconds": 8.5095249,
+    "scope": "One paired full CLI run, two images, local cached weights and CPU FAISS",
+    "fit_seconds": 12.5609469
+  },
+  "threshold": 0.21386615946888923,
+  "calibration_scores_equal": true,
+  "reference_images": [
+    "024.JPG"
+  ],
+  "profile_bytes": 26750156,
+  "query_checks": [
+    {
+      "image": "006.JPG",
+      "decision": "OK",
+      "score": 0.1664742574095726,
+      "map_equal": true
+    },
+    {
+      "image": "000.JPG",
+      "decision": "NG",
+      "score": 0.22453880906105042,
+      "map_equal": true
+    }
+  ],
+  "negative_checks": [
+    "duplicate fitting input rejected after profile reload",
+    "inconsistent stored threshold rejected"
+  ]
+}

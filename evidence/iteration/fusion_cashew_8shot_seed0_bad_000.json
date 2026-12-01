@@ -1,0 +1,23 @@
+{
+  "image": "work\\data\\VisA_pytorch\\1cls\\cashew\\test\\bad\\000.JPG",
+  "method": "fusion",
+  "category": "cashew",
+  "shot": 8,
+  "seed": 0,
+  "score": 0.1616325080394745,
+  "threshold": 0.16010839588940146,
+  "decision": "NG",
+  "references": [
+    "024.JPG",
+    "025.JPG",
+    "026.JPG",
+    "027.JPG",
+    "028.JPG",
+    "029.JPG",
+    "030.JPG",
+    "031.JPG"
+  ],
+  "resolution": 448,
+  "search_backend": "cuda",
+  "cuda_tile": 2048
+}

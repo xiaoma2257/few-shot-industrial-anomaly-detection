@@ -1,0 +1,26 @@
+{
+  "contrast": "local2x2 minus top1pct at empirical 5 percent FPR",
+  "replicates": 5000,
+  "seed": 3201,
+  "observed": 0.06052847719514387,
+  "percentile_range_95": [
+    0.010683807120210656,
+    0.1326868155267277
+  ],
+  "by_category": {
+    "candle": 0.05405405405405406,
+    "capsules": 0.0854700854700855,
+    "cashew": 0.0,
+    "chewinggum": -0.05555555555555558,
+    "fryum": -0.0370370370370372,
+    "pipe_fryum": 0.3162393162393162
+  },
+  "leave_one_category_out": {
+    "candle": 0.06182336182336179,
+    "capsules": 0.0555401555401555,
+    "cashew": 0.0726341726341726,
+    "chewinggum": 0.08374528374528371,
+    "fryum": 0.08004158004158005,
+    "pipe_fryum": 0.009386309386309355
+  }
+}

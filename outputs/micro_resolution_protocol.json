@@ -1,0 +1,18 @@
+{
+  "design": "Fixed 2 x 2 sensitivity study of input scale and already selected layer fusion on the existing benchmark",
+  "test_scope": "Six prescribed VisA 1cls categories, all test images, 1 shot, seeds 0, 1 and 2",
+  "conditions": [448, 672],
+  "methods": ["official final block", "equal fusion of block 8 and block 11 distances, zero based"],
+  "fixed_controls": "Identical reference and calibration files per paired seed; frozen ViT-S/14, agnostic geometry, eight reference rotations, final-block PCA, CPU exact FAISS, top 1% mean, 95th percentile of 20 normal calibration images independently per condition",
+  "image_outcomes": "Category and macro image AUROC, normal false alarm rate, all-defect miss rate, and miss rate on pre-existing subset with native mask area at most 0.1 percent. Report paired transitions, tiny-defect recall at a retrospective 5 percent normal-image false-positive budget, and five previously fixed hard cases.",
+  "fixed_cases": [
+    ["cashew", "bad/063.JPG"],
+    ["candle", "bad/039.JPG"],
+    ["capsules", "bad/087.JPG"],
+    ["chewinggum", "bad/033.JPG"],
+    ["fryum", "bad/031.JPG"]
+  ],
+  "localization": "Compare on the intersection of the original image regions covered by both crops, sampled on the 448 grid. Map each raw patch map to the common grid via original-image geometry, apply identical Gaussian sigma 4 on that grid, include zero-mask normal images and avoid per-image normalization. Also report pixel AUROC restricted to tiny-defect images and all normal images.",
+  "timing": "Matched held-out normal images, five per category excluding normal calibration and reference candidates, warmed and alternating condition order. Time includes uncached feature extraction and map creation, excludes bank building and disk output; record peak PyTorch allocated CUDA bytes.",
+  "interpretation": "A secondary, retrospective sensitivity study on the previously used benchmark. No test-based selection or replacement of the 448 main experiment."
+}
